@@ -1,0 +1,14 @@
+# Render reads this to run the CastLink website for free.
+services:
+  - type: web
+    name: castlink-tv
+    runtime: python
+    plan: free
+    buildCommand: echo "nothing to install"
+    startCommand: python relay.py
+    healthCheckPath: /api/hello
+    envVars:
+      - key: CASTLINK_SECRET
+        generateValue: true
+      - key: PYTHON_VERSION
+        value: 3.12.8

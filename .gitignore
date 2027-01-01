@@ -1,0 +1,16 @@
+__pycache__/
+dist/
+design/
+ios/
+.github/
+.claude/
+site.txt
+tv-keys.json
+favourites.json
+ffmpeg.exe
+temp/
+work/
+android/castlink.keystore
+android/tools/
+desktop/tools/
+desktop/target/

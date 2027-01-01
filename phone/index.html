@@ -1,0 +1,1025 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a1424">
+<title>CastLink</title>
+<!-- Added to a phone's Home Screen, this opens full screen with the CastLink icon. -->
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="CastLink">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="/icon.png">
+<link rel="manifest" href="/manifest.json">
+<style>
+/* Every number, drawn to match the logo rings (made by design/numbers/font.py) */
+@font-face { font-family: "CastLink Numbers"; font-weight: 400; src: url(data:font/woff;base64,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) format("woff"); unicode-range: U+30-39; }
+@font-face { font-family: "CastLink Numbers"; font-weight: 700; src: url(data:font/woff;base64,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) format("woff"); unicode-range: U+30-39; }
+:root {
+  color-scheme: dark;
+  --bg: #0a1424; --text: #eef2f5; --muted: #a9b5c0; --gold: #ffd166; --shine: linear-gradient(160deg, #ffe08f, #ffc142); --ink: #0a1424; --bad: #ff9c8f; --good: #7fd8a4;
+  --glass: linear-gradient(160deg, rgba(130,170,220,.20), rgba(60,98,150,.13) 45%, rgba(40,70,116,.18));
+  --well: rgba(4,9,18,.38);
+  --edge: inset 0 1px 0 rgba(255,255,255,.22), inset 0 0 0 1px rgba(255,255,255,.07), inset 0 -1px 0 rgba(0,0,0,.25);
+  --lift: 0 1px 1px rgba(0,0,0,.25), 0 8px 20px -8px rgba(0,0,0,.4), 0 24px 48px -24px rgba(0,0,0,.55);
+}
+/* Quick taps are presses on a remote, not a double tap to zoom in. Two fingers still zoom. */
+* { box-sizing: border-box; touch-action: manipulation; }
+html { background: var(--bg); }
+body { margin: 0 auto; max-width: 940px; min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; padding: calc(14px + env(safe-area-inset-top)) 14px calc(14px + env(safe-area-inset-bottom)); color: var(--text); font: 16px/1.45 "CastLink Numbers", -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, sans-serif; }
+/* Soft light behind the panels, so the glass has something to pick up. */
+body::before, body::after { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; background:
+  radial-gradient(60vmax 46vmax at 92% -6%, rgba(63,116,192,.24), transparent 70%),
+  radial-gradient(70vmax 60vmax at -12% 34%, rgba(36,68,110,.8), transparent 70%),
+  radial-gradient(60vmax 50vmax at 104% 96%, rgba(36,68,110,.65), transparent 70%), var(--bg); }
+/* The same backdrop again above the header, so the page does not show past it when scrolled. */
+body::after { z-index: 4; clip-path: inset(0 0 calc(100% - 40px - env(safe-area-inset-top)) 0); }
+
+.glass { background: var(--glass); box-shadow: var(--edge), var(--lift); -webkit-backdrop-filter: blur(22px) saturate(1.5); backdrop-filter: blur(22px) saturate(1.5); }
+@media (prefers-reduced-transparency: reduce) { .glass { background: #152844; } }
+
+button, select, textarea { font: inherit; color: inherit; }
+button { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; border: 0; border-radius: 999px; padding: 11px 16px; font-weight: 650; background: rgba(255,255,255,.08); box-shadow: inset 0 1px 0 rgba(255,255,255,.12); cursor: pointer; transition: background .15s, transform .15s; }
+button:hover { background: rgba(255,255,255,.14); }
+button:active { transform: scale(.97); }
+button:disabled { opacity: .45; cursor: default; transform: none; }
+:focus-visible, #layout input:focus-visible + span { outline: 3px solid var(--gold); outline-offset: 2px; }
+svg { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Box numbers, drawn to match the logo rings */
+.n { width: 11px; height: 14px; stroke-width: 16.5; }
+.num .n { display: block; width: 14px; height: 18px; }
+.row .seg .n { display: block; margin: 5px auto; }
+
+/* Floating bar */
+header { position: sticky; top: calc(14px + env(safe-area-inset-top)); z-index: 5; display: flex; align-items: center; gap: 10px; padding: 7px 7px 7px 10px; border-radius: 999px; }
+header img { height: 38px; margin-left: 2px; }
+h1 { flex: 1; margin: 0; font-size: 28px; line-height: 1.2; font-weight: 900; letter-spacing: -.025em; }
+h1 b { font-weight: inherit; color: var(--gold); }
+#home { flex: 1; display: flex; align-items: center; gap: 10px; color: inherit; text-decoration: none; }
+#swap { flex: none; display: flex; padding: 4px; border-radius: 999px; font-size: 15px; background: var(--well); }
+#swap[hidden] { display: none; }
+#swap > * { padding: 6px 13px; border-radius: 999px; font-weight: 700; color: #c9d2dc; text-decoration: none; }
+#swap b { color: var(--ink); background: var(--shine); }
+#swap svg { width: 17px; height: 17px; margin-right: 6px; vertical-align: -3px; fill: none; stroke: currentColor; stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; }
+@media (max-width: 640px) { #swap svg { display: none; } header:has(#swap:not([hidden]) + #tv-pick:not([hidden])) h1 { display: none; } header:has(#swap:not([hidden])) { gap: 7px; } #swap { padding: 3px; font-size: 14.5px; } #swap > * { padding: 7px 10px; } #home img { height: 34px; } #tv { padding-left: 27px; padding-right: 31px; } }
+#tv-pick { position: relative; display: flex; align-items: center; min-width: 0; border-radius: 999px; background: var(--well); }
+#dot { position: absolute; left: 14px; width: 8px; height: 8px; border-radius: 50%; background: #6f7d8a; pointer-events: none; }
+#dot.on { background: var(--good); }
+#tv-pick svg { position: absolute; right: 11px; width: 16px; pointer-events: none; }
+#tv { -webkit-appearance: none; appearance: none; min-width: 0; max-width: 46vw; padding: 10px 34px 10px 30px; border: 0; border-radius: 999px; background: none; font-weight: 650; text-overflow: ellipsis; cursor: pointer; }
+#tv option { background: #12223a; }
+
+main { margin-top: 14px; }
+.card { border-radius: 26px; padding: 18px; }
+.head { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-bottom: 16px; }
+h2 { flex: 1; margin: 0; display: flex; align-items: center; gap: 10px; font-size: 17px; font-weight: 850; letter-spacing: .02em; text-transform: uppercase; white-space: nowrap; }
+h2::before { content: ""; width: 4px; height: 20px; border-radius: 2px; background: linear-gradient(#ffdf94, #e79a24); }
+
+/* 1 / 2 / 4 picker */
+.seg { display: flex; padding: 4px; border-radius: 999px; background: var(--well); box-shadow: inset 0 1px 3px rgba(0,0,0,.35); }
+#layout { position: relative; }
+#layout label { flex: 1; cursor: pointer; }
+#layout input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+#layout span { display: flex; align-items: center; justify-content: center; gap: 8px; min-width: 76px; padding: 9px 16px; border-radius: 999px; font-weight: 700; color: var(--muted); transition: background .2s, color .2s; }
+#size { margin-bottom: 14px; border-radius: 22px; }
+#size button { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 1px; padding: 7px 2px; border-radius: 18px; font-size: 14px; font-weight: 650; background: none; box-shadow: none; color: var(--muted); }
+#size button[aria-pressed="true"] { background: var(--shine); color: var(--ink); }
+#size svg { width: 30px; height: 24px; }
+@media (max-width: 400px) { #size button { justify-content: center; padding: 7px 0; font-size: 13px; line-height: 1.25; } }
+#layout input:checked + span { background: var(--shine); color: var(--ink); box-shadow: inset 0 1px 0 rgba(255,255,255,.5), 0 3px 10px -3px rgba(255,209,102,.5); }
+
+#boxes { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+.box { padding: 14px; border-radius: 18px; background: var(--well); box-shadow: inset 0 0 0 1px rgba(255,255,255,.06); transition: box-shadow .2s; }
+.box:focus-within { box-shadow: inset 0 0 0 2px var(--gold); }
+.box-top { display: flex; align-items: center; gap: 12px; }
+.num { display: grid; place-items: center; width: 40px; height: 40px; flex: none; border-radius: 12px; font-weight: 800; color: var(--gold); background: rgba(255,209,102,.13); box-shadow: inset 0 0 0 1px rgba(255,209,102,.24); }
+button.num { padding: 0; font: inherit; font-weight: 800; cursor: grab; touch-action: none; }
+button.num:hover { background: rgba(255,209,102,.24); }
+.box.held { position: relative; z-index: 3; pointer-events: none; opacity: .92; background: #12223a; box-shadow: inset 0 0 0 2px var(--gold), 0 24px 40px -12px rgba(0,0,0,.7); transition: none; }
+.box.from { box-shadow: inset 0 0 0 2px var(--gold); }
+.box.from .num { background: var(--shine); color: var(--ink); }
+.box.pick { cursor: pointer; box-shadow: inset 0 0 0 2px rgba(255,209,102,.4); }
+.box.pick * { pointer-events: none; }
+.box.pick .num { pointer-events: auto; }
+.box.over { box-shadow: inset 0 0 0 3px var(--gold); }
+#move-tip { margin: 12px 4px 0; font-size: 14px; color: var(--muted); }
+.box-top label { flex: 1; min-width: 0; cursor: text; }
+.box-top b { display: block; line-height: 1.25; }
+.box-top small { display: block; font-size: 14px; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.wipe { flex: none; display: grid; place-items: center; width: 42px; height: 42px; padding: 0; color: #fff; background: rgba(255,255,255,.09); box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.2); }
+.wipe:hover { background: rgba(255,255,255,.17); }
+.wipe svg { width: 22px; height: 22px; stroke-width: 2.4; }
+.wipe.star svg { width: 20px; height: 20px; stroke-width: 2; }
+.link { position: relative; margin-top: 12px; }
+.link > svg { position: absolute; left: 14px; top: 14px; color: #8b98a5; pointer-events: none; }
+.box.full .link > svg { color: var(--gold); }
+.link textarea { display: block; width: 100%; height: 48px; padding: 12px 14px 12px 44px; border: 0; outline: 0; resize: none; overflow: hidden; white-space: nowrap; border-radius: 14px; line-height: 24px; background: rgba(255,255,255,.055); box-shadow: inset 0 0 0 1px rgba(255,255,255,.07); }
+.link textarea::placeholder { color: #9aa7b3; }
+/* Not being edited: the name of the video instead of a long address. */
+.link span { position: absolute; left: 44px; right: 14px; top: 12px; line-height: 24px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; pointer-events: none; }
+.box.full .link textarea:not(:focus) { color: transparent; }
+.link textarea:focus { height: 96px; overflow: auto; white-space: pre-wrap; word-break: break-all; font-size: 16px; background: rgba(4,9,18,.5); }
+.link textarea:focus ~ span { display: none; }
+.star[aria-pressed="true"] { color: var(--gold); }
+.star[aria-pressed="true"] svg { fill: currentColor; }
+.box-top .wipe + .wipe { margin-left: -4px; }
+#favs { margin-top: 14px; }
+#now:not([hidden]) + #setup { margin-top: 14px; }
+#setup summary { display: flex; align-items: center; cursor: pointer; list-style: none; border-radius: 12px; }
+#setup summary::-webkit-details-marker { display: none; }
+#setup summary svg { transition: transform .2s; }
+#setup[open] summary svg { transform: rotate(180deg); }
+#setup p { margin: 14px 0; color: var(--muted); }
+#setup nav { border-radius: 18px; overflow: hidden; background: var(--well); box-shadow: inset 0 0 0 1px rgba(255,255,255,.06); }
+#setup nav a { display: flex; align-items: center; gap: 12px; padding: 14px 16px; color: var(--text); text-decoration: none; }
+#setup nav a + a { border-top: 1px solid rgba(255,255,255,.07); }
+#setup nav a:hover { background: rgba(255,255,255,.05); }
+#setup nav span { flex: 1; min-width: 0; }
+#setup nav b, #setup nav small { display: block; }
+#setup nav small { margin-top: 1px; font-size: 14px; color: var(--muted); }
+#setup nav svg { color: var(--gold); }
+#favs .head { margin-bottom: 12px; }
+#fav-list { display: flex; flex-wrap: wrap; gap: 8px; }
+#fav-list button { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#pair { margin-bottom: 14px; }
+#pair p { margin: 0 0 14px; color: var(--muted); }
+#pair .head + p b { display: block; font-size: 20px; line-height: 1.3; color: #fff; }
+#pair #pair-msg { margin: 14px 4px 0; color: var(--bad); }
+#pair-msg:empty { display: none; }
+#pair #pair-help { margin: 16px 4px 0; }
+#pair-help a, #help a { color: var(--gold); }
+#help { margin: 16px 4px 0; }
+#pair-help b { color: var(--text); overflow-wrap: anywhere; }
+/* Six boxes like the ones on the TV. They only show what is typed: one plain text field lies over all of them. */
+#code-box { position: relative; max-width: 470px; margin: 4px auto 0; }
+#code-tiles { display: flex; gap: 7px; }
+#code-tiles span { flex: 1; min-width: 0; height: 62px; display: grid; place-items: center; border-radius: 14px; font: 700 27px -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", system-ui, sans-serif; color: #fff; background: var(--well); box-shadow: inset 0 0 0 1px rgba(255,255,255,.1); }
+#code-tiles span:nth-child(4) { margin-left: 11px; }
+#code-tiles span.in { background: linear-gradient(#2f5488, #162a48); box-shadow: inset 0 1px 0 rgba(255,255,255,.3), inset 0 0 0 1px rgba(255,255,255,.08); }
+#code-tiles.bad span { box-shadow: inset 0 0 0 1.5px var(--bad); }
+#code:focus + #code-tiles span.at { box-shadow: inset 0 0 0 2px var(--gold); }
+#code:focus + #code-tiles span.at::after { content: ""; width: 2px; height: 27px; border-radius: 2px; background: var(--gold); animation: blink 1.1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+#code { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; padding: 0; border: 0; outline: 0; font-size: 16px; text-align: center; color: transparent; caret-color: transparent; background: none; cursor: text; }
+#code::selection { background: transparent; }
+.err { margin: 8px 0 0; font-size: 14px; color: var(--bad); }
+.err:empty { display: none; }
+
+.actions { display: flex; gap: 10px; margin-top: 16px; }
+#send, .go { flex: 1; display: flex; align-items: center; justify-content: center; gap: 8px; padding: 15px; font-size: 17px; font-weight: 750; color: var(--ink); background: var(--shine); box-shadow: inset 0 1px 0 rgba(255,255,255,.6), 0 10px 24px -12px rgba(255,209,102,.65); }
+#send:hover, .go:hover { filter: brightness(1.06); }
+#send svg { fill: currentColor; }
+#msg { margin: 14px 4px 0; color: var(--muted); }
+#msg:empty { display: none; }
+#msg.bad { color: var(--bad); }
+
+#none, #tip { display: flex; align-items: center; gap: 14px; }
+#tip { margin-bottom: 14px; }
+#none p, #tip p { margin: 2px 0 0; color: var(--muted); }
+
+/* Controls float over the page while something plays */
+#now { position: sticky; bottom: calc(14px + env(safe-area-inset-bottom)); z-index: 4; padding: 16px 16px 14px; border-radius: 32px; background: linear-gradient(170deg, rgba(130,170,220,.20), rgba(14,28,50,.46) 38%, rgba(30,56,96,.40)); box-shadow: 0 18px 50px rgba(0,0,0,.45), inset 0 0 24px rgba(255,255,255,.05); -webkit-backdrop-filter: blur(16px) saturate(1.8) brightness(.78); backdrop-filter: blur(16px) saturate(1.8) brightness(.78); }
+/* Light catches the edge of the glass at two corners. */
+#now::after, #stop::after { content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1.2px; background: linear-gradient(135deg, rgba(255,255,255,.7), rgba(255,255,255,.12) 28%, rgba(255,255,255,.06) 60%, rgba(255,255,255,.45)); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); pointer-events: none; }
+@media (prefers-reduced-transparency: reduce) { #now { background: #152844; } }
+#now::before { content: ""; position: absolute; left: 0; right: 0; bottom: 100%; height: 14px; }
+.now-top { display: flex; align-items: center; gap: 12px; padding-left: 4px; }
+#now-text { flex: 1; min-width: 0; line-height: 1.3; }
+#now-line { font-weight: 700; }
+#now-time { font-size: 14px; color: var(--muted); font-variant-numeric: tabular-nums; }
+#stop { position: relative; display: flex; align-items: center; justify-content: center; flex: none; width: 44px; height: 44px; padding: 0; color: var(--bad); box-shadow: none; }
+#stop svg { width: 14px; height: 14px; fill: currentColor; stroke: none; }      /* whole pixels, so its edges are sharp */
+#now-line, #now-time { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#extra { display: flex; flex-wrap: wrap; gap: 8px; }
+#extra > :not([hidden]) { margin-top: 12px; }
+#go-live { color: var(--ink); background: var(--shine); }
+.drop { position: relative; display: flex; align-items: center; flex: none; border-radius: 999px; background: var(--well); }
+.drop svg { position: absolute; right: 11px; width: 16px; pointer-events: none; }
+.drop select { max-width: 220px; text-overflow: ellipsis; -webkit-appearance: none; appearance: none; padding: 11px 32px 11px 16px; border: 0; border-radius: 999px; background: none; font-weight: 650; cursor: pointer; }
+.drop option { background: #12223a; }
+/* The time slider. --p is how far along the video is, from 0 to 1. It swells when touched. */
+#seek { --p: 0; position: relative; height: 40px; margin: 4px 4px 0; border-radius: 12px; cursor: pointer; touch-action: none; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; }
+#track { position: absolute; left: 0; right: 0; top: 16px; height: 8px; border-radius: 9px; background: rgba(255,255,255,.22); overflow: hidden; transition: top .22s cubic-bezier(.3,1.4,.6,1), height .22s cubic-bezier(.3,1.4,.6,1); }
+#fill { height: 100%; width: calc(var(--p) * 100%); background: rgba(255,255,255,.86); transition: background .2s; }
+#seek.held #track { top: 11px; height: 18px; }
+#seek.held #fill { background: #fff; }
+/* Where a click would go, for a mouse. */
+#peek { position: absolute; bottom: 36px; left: 0; padding: 4px 10px; border-radius: 999px; font-size: 13px; font-weight: 650; font-variant-numeric: tabular-nums; color: var(--ink); background: #fff; box-shadow: 0 6px 18px rgba(0,0,0,.4); transform: translateX(-50%); pointer-events: none; opacity: 0; transition: opacity .15s; }
+#times { display: flex; align-items: baseline; gap: 8px; margin: 0 4px; font-size: 13px; line-height: 20px; color: var(--muted); font-variant-numeric: tabular-nums; }
+#seek-tip { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-align: center; }
+#seek.held + #times #at { color: #fff; font-weight: 700; }
+@media (hover: hover) {
+  #seek:hover:not(.held) #track { top: 14px; height: 12px; }
+  #seek:hover:not(.held) #peek { opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) { #track, #fill, #peek { transition: none; } }
+.row { display: flex; align-items: center; gap: 8px; margin-top: 12px; }
+#single { justify-content: center; gap: 30px; margin-top: 6px; }
+#single button { display: flex; align-items: center; justify-content: center; width: 64px; height: 64px; padding: 0; background: none; box-shadow: none; }
+#single button:active { background: rgba(255,255,255,.12); transform: scale(.9); }
+#single svg { width: 42px; height: 42px; stroke-width: 1.5; }
+#single text { font-size: 7.4px; font-weight: 700; text-anchor: middle; fill: currentColor; stroke: none; }
+#toggle svg { width: 48px; height: 48px; fill: currentColor; stroke: none; }
+#toggle .play, #toggle.paused .pause { display: none; }
+#toggle.paused .play { display: block; }
+@media (hover: hover) { #single button:hover { background: rgba(255,255,255,.09); } }
+.row > span { width: 86px; padding-left: 4px; font-size: 14px; color: var(--muted); }
+.row .seg { flex: 1; }
+.row .seg button { flex: 1; padding: 8px 4px; background: none; box-shadow: none; color: var(--muted); }
+.row .seg button[aria-pressed="true"] { background: var(--shine); color: var(--ink); }
+
+@media (max-width: 380px) {
+  h1 { font-size: 23px; }
+  header { gap: 8px; }
+  #tv { padding-right: 38px; }
+  .now-top { flex-wrap: wrap; }
+  #now-text { flex-basis: 100%; }
+  #quality-pick, #quality { flex: 1; }
+  .box { padding: 12px; }
+  .box-top { gap: 9px; }
+  .box-top b { font-size: 15px; white-space: nowrap; }
+}
+@media (max-width: 340px) {
+  #swap > * { padding: 7px 8px; font-size: 13.5px; }
+  #swap ~ #tv-pick[hidden] { display: none; }
+  header:has(#swap:not([hidden])) h1 { display: none; }
+}
+@media (max-width: 310px) {
+  #swap > * { padding: 6px; font-size: 13px; }
+  header img { height: 28px; }
+  h1 { font-size: 19px; }
+  #tv { padding-left: 26px; }
+  .card { padding: 14px; }
+  #layout span { min-width: 0; padding: 9px 8px; }
+  .box-top { gap: 6px; }
+  .num { width: 32px; height: 36px; }
+  #size { padding: 2px; }
+  #size button { font-size: 12px; }
+  .row > span { width: 72px; }
+  .row .seg { padding: 3px; }
+  #single { gap: 14px; }
+  #send { padding: 15px 6px; gap: 5px; font-size: 15px; white-space: nowrap; }
+  #clear { padding: 11px 12px; }
+}
+/* A phone on its side: nothing floats, or it would cover the page. */
+@media (max-height: 520px) { header, #now { position: static; } }
+@media (max-width: 480px) { .seg#layout { width: 100%; } }
+@media (min-width: 700px) {
+  body { padding: 22px 22px 22px; }
+  header { top: 22px; }
+  header img { height: 46px; margin-left: 6px; }
+  h1 { font-size: 33px; }
+  .card { padding: 24px; }
+  main { margin-bottom: 22px; }
+  #boxes[data-n="2"], #boxes[data-n="4"] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #now { bottom: 22px; }
+  #now:not([hidden]) + #setup { margin-top: 22px; }
+  #multi { display: flex; gap: 20px; }
+  #multi .row { flex: 1; }
+}
+@media (max-width: 699px) { main { margin-bottom: 14px; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+[hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<svg style="display:none"><symbol id="n1" viewBox="-10 -2 80 104"><path d="M18 24L42 7V93"/></symbol><symbol id="n2" viewBox="-5 -2 80 104"><path d="M8 28C11 14 21 7 34 7C49 7 60 16 60 29C60 41 50 50 38 60C25 71 12 82 8 93H62"/></symbol><symbol id="n3" viewBox="-4 -2 80 104"><path d="M11 7H59L34 40C74 38 74 93 35 93C20 93 11 85 7 75"/></symbol><symbol id="n4" viewBox="-1.25 -2 80 104"><path d="M55 93V7L7.5 71H70"/></symbol></svg>
+<header class="glass">
+  <a id="home"><img src="/mark.svg" alt=""><h1>Cast<b>Link</b></h1></a>
+  <nav id="swap" aria-label="TV or remote" hidden><a href="/tv/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="12" rx="2.5"/><path d="M8 20h8"/></svg>TV</a><b aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18h2"/></svg>Remote</b></nav>
+  <div id="tv-pick" hidden>
+    <i id="dot"></i>
+    <select id="tv" aria-label="Play on"></select>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+  </div>
+</header>
+
+<main>
+  <div id="none" class="card glass">
+    <div class="num"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2.5"/><path d="M8 20h8"/></svg></div>
+    <div><b>Open CastLink on your TV</b><p>It shows up here as soon as it connects.</p></div>
+  </div>
+
+  <form id="pair" class="card glass" hidden>
+    <div class="head"><h2>Pair a TV</h2></div>
+    <p><b>Enter the code on your TV</b>Open CastLink on it first. You only do this once.</p>
+    <div id="code-box">
+      <input id="code" aria-label="Pairing code, 6 letters and numbers" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" enterkeyhint="go" required>
+      <div id="code-tiles" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+    </div>
+    <div class="actions">
+      <button id="pair-cancel" type="button">Cancel</button>
+      <button id="pair-go" class="go">Pair</button>
+    </div>
+    <p id="pair-msg" role="status"></p>
+    <p id="pair-help">Nothing on your TV yet? See <b>Set up your TV</b> below to install the app, or open <b id="tv-address"></b> in its web browser.</p>
+  </form>
+
+  <div id="tip" class="card glass" hidden>
+    <div class="num"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.6"/><path d="M11 18.6h2M12 14V7.4M9.3 10L12 7.3l2.7 2.7"/></svg></div>
+    <div><b>Paired. This page is your remote.</b><p>Links you paste here play on your TV.</p></div>
+  </div>
+
+  <form id="form" class="card glass" hidden>
+    <div class="head">
+      <h2>Your screen</h2>
+      <div id="layout" class="seg" role="radiogroup" aria-label="How many boxes">
+        <label><input type="radio" name="n" value="1" aria-label="1 box"><span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/></svg><svg class="n" aria-hidden="true"><use href="#n1"/></svg></span></label>
+        <label><input type="radio" name="n" value="2" aria-label="2 boxes"><span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="8.2" height="10" rx="2.4"/><rect x="13.8" y="7" width="8.2" height="10" rx="2.4"/></svg><svg class="n" aria-hidden="true"><use href="#n2"/></svg></span></label>
+        <label><input type="radio" name="n" value="4" aria-label="4 boxes"><span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="3.5" width="7.7" height="6.7" rx="1.9"/><rect x="13.8" y="3.5" width="7.7" height="6.7" rx="1.9"/><rect x="2.5" y="13.8" width="7.7" height="6.7" rx="1.9"/><rect x="13.8" y="13.8" width="7.7" height="6.7" rx="1.9"/></svg><svg class="n" aria-hidden="true"><use href="#n4"/></svg></span></label>
+      </div>
+    </div>
+    <div id="size" class="seg" role="group" aria-label="Size of the 2 boxes" hidden><button type="button" value="1"><svg viewBox="0 0 30 24" aria-hidden="true"><rect x="1.5" y="5.88" width="17" height="12.24" rx="2.4"/><rect x="20.5" y="9.12" width="8" height="5.76" rx="2.4"/></svg>Big left</button><button type="button" value="0"><svg viewBox="0 0 30 24" aria-hidden="true"><rect x="1.5" y="7.536" width="12.4" height="8.928" rx="2.4"/><rect x="16.1" y="7.536" width="12.4" height="8.928" rx="2.4"/></svg>Same</button><button type="button" value="2"><svg viewBox="0 0 30 24" aria-hidden="true"><rect x="1.5" y="9.12" width="8" height="5.76" rx="2.4"/><rect x="11.5" y="5.88" width="17" height="12.24" rx="2.4"/></svg>Big right</button><button type="button" value="5"><svg viewBox="0 0 30 24" aria-hidden="true"><path d="M7 11V5.4A2.4 2.4 0 0 1 9.4 3h16.7a2.4 2.4 0 0 1 2.4 2.4v8.2a2.4 2.4 0 0 1-2.4 2.4H16"/><rect x="1.5" y="12" width="13" height="9" rx="2"/></svg>Overlap</button><button type="button" value="3"><svg viewBox="0 0 30 24" aria-hidden="true"><rect x="3" y="3" width="24" height="18" rx="2.6"/><rect x="15.5" y="12.5" width="8.5" height="5.6" rx="1.4" fill="currentColor"/></svg>Corner</button></div>
+    <div id="boxes"></div>
+    <p id="move-tip" hidden>To move a link, drag its number, or tap it and then another box.</p>
+    <div class="actions">
+      <button id="clear" type="button">Clear all</button>
+      <button id="send"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>Play on TV</button>
+    </div>
+    <p id="msg" role="status"></p>
+    <p id="help" hidden><a href="/get/how-to-use">How to use CastLink</a></p>
+  </form>
+
+  <section id="favs" class="card glass" hidden>
+    <div class="head"><h2>Favourites</h2></div>
+    <div id="fav-list"></div>
+  </section>
+</main>
+
+<section id="now" class="glass" aria-label="Now playing" hidden>
+  <div class="now-top">
+    <div id="now-text"><div id="now-line"></div><div id="now-time"></div></div>
+    <div id="quality-pick" class="drop" hidden>
+      <select id="quality" aria-label="Quality"></select>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+    </div>
+    <button id="stop" aria-label="Stop" title="Stop"><svg viewBox="0 0 14 14" aria-hidden="true"><rect width="14" height="14" rx="3.5"/></svg></button>
+  </div>
+  <div id="timeline">
+    <div id="seek" role="slider" tabindex="0" aria-label="Time" aria-valuemin="0"><div id="track"><div id="fill"></div></div><div id="peek"></div></div>
+    <div id="times"><span id="at"></span><span id="seek-tip"></span><span id="length"></span></div>
+  </div>
+  <div id="multi">
+    <div class="row"><span>Sound</span><div class="seg" id="audio"></div></div>
+    <div class="row"><span>Full screen</span><div class="seg" id="full"></div></div>
+  </div>
+  <div id="extra">
+    <div id="captions-pick" class="drop" hidden>
+      <select id="captions" aria-label="Captions"></select>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+    </div>
+    <button id="go-live" hidden>Go to live</button>
+  </div>
+  <div id="single" class="row">
+    <button data-jump="-30" aria-label="Back 30 seconds" title="Back 30 seconds"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.5a8 8 0 1 1-7.4 5"/><path d="M12.6 1.8L9.6 4.5l3 2.7"/><text x="12" y="15.2">30</text></svg></button>
+    <button id="toggle" aria-label="Pause"><svg class="pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="5.6" y="4" width="4.6" height="16" rx="1.5"/><rect x="13.8" y="4" width="4.6" height="16" rx="1.5"/></svg><svg class="play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5.2v13.6a1.3 1.3 0 0 0 2 1.1l10.6-6.8a1.3 1.3 0 0 0 0-2.2L9 4.1a1.3 1.3 0 0 0-2 1.1z"/></svg></button>
+    <button data-jump="30" aria-label="Skip 30 seconds" title="Skip 30 seconds"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.5a8 8 0 1 0 7.4 5"/><path d="M11.4 1.8l3 2.7-3 2.7"/><text x="12" y="15.2">30</text></svg></button>
+  </div>
+</section>
+
+<details id="setup" class="card glass" hidden>
+  <summary><h2>Set up your TV</h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+  <p>Choose your TV and we will walk you through it. Then open CastLink on the TV and pair it here, once.</p>
+  <nav>
+    <a href="/setup#android"><span><b>Fire TV, Google TV, Android TV</b><small>Uses the free Downloader app</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+    <a href="/setup#samsung"><span><b>Samsung</b><small>Needs a computer once</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+    <a href="/setup#lg"><span><b>LG</b><small>Needs a computer. Renew monthly</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+    <a href="/setup#roku"><span><b>Roku</b><small>Needs a computer once. 1 box only</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+    <a href="/setup#vizio"><span><b>Vizio</b><small>Add a Fire TV Stick or a Roku</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+    <a href="/setup#browser"><span><b>Any TV with a web browser</b><small>Works too, no install. The app is better</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+  </nav>
+</details>
+
+<script>
+const $ = id => document.getElementById(id);
+let tvs = [], shown = null, saved = {}, hosted = false, pairing = false, ready = false;
+try { saved = JSON.parse(localStorage.getItem('castlink')) || {}; } catch {}
+const links = saved.links || ['', '', '', ''];
+let count = saved.count || 1;
+let paired = saved.paired || [];      // on the website only: TVs this phone has the token for
+
+function keep() { localStorage.setItem('castlink', JSON.stringify({ links, count, paired, tv: $('tv').value || saved.tv, sent: saved.sent, favs: hosted ? favs : undefined })); }
+function say(text, bad) { $('msg').textContent = text; $('msg').className = bad ? 'bad' : ''; }
+function clock(s) {
+  const h = Math.floor(s / 3600), m = Math.floor(s / 60) % 60, x = String(Math.floor(s % 60)).padStart(2, '0');
+  return h ? `${h}:${String(m).padStart(2, '0')}:${x}` : `${m}:${x}`;
+}
+
+async function send(cmd) {
+  try {
+    const r = await fetch('/api/send', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ tv: $('tv').value, token: (paired.find(p => p.id === $('tv').value) || {}).token, ...cmd })
+    });
+    const data = await r.json();
+    if (!r.ok) { say(data.error, true); return null; }
+    return data;
+  } catch { say(hosted ? 'Cannot reach CastLink. Check your internet connection.' : 'Cannot reach your PC. Is CastLink still running on it?', true); return null; }
+}
+
+const PLACES = { 2: ['Left', 'Right'], 4: ['Top left', 'Top right', 'Bottom left', 'Bottom right'] };
+function site(link) {
+  if (!link) return 'Empty';
+  try {
+    // Long server names say less than the site they belong to.
+    const host = new URL(link.includes('://') ? link : 'https://' + link).hostname.replace(/^www\./, ''), parts = host.split('.');
+    if (host.length <= 24 || /^[\d.]+$/.test(host)) return host;
+    return parts.slice(parts.length > 2 && parts[parts.length - 2].length <= 3 ? -3 : -2).join('.');
+  } catch { return 'Not a full link'; }
+}
+// What to call a link: its file, with the folder in front when the file name alone says nothing.
+function fileName(link) {
+  if (!link) return '';
+  const path = link.replace(/^[a-z]+:\/\//i, '').split(/[?#]/)[0].split('/').slice(1).filter(Boolean);
+  let name = path.pop() || 'Video link', folder = path.pop() || '';
+  try { name = decodeURIComponent(name); folder = decodeURIComponent(folder); } catch {}
+  if (/^(master|index|playlist|manifest|chunklist|stream|live|video)\.\w+$/i.test(name) && folder && folder.length <= 24 && !(folder.length > 11 && /\d/.test(folder))) name = folder + ' / ' + name;
+  if (/^\.\w+$/.test(name)) name = folder && folder.length <= 24 && !(folder.length > 11 && /\d/.test(folder)) ? folder : 'Video link';
+  return name.length > 60 ? name.slice(0, 40) + '\u2026' + name.slice(-16) : name;
+}
+
+let favs = [], target = 0;
+async function loadFavs() {
+  if (hosted) { favs = saved.favs || []; drawFavs(); return; }
+  try { favs = (await (await fetch('/api/favourites')).json()).items; drawFavs(); } catch {}
+}
+async function toggleFav(url) {
+  const had = favs.find(f => f.url === url);
+  if (had) { if (!confirm(`Remove "${had.name}" from favourites?`)) return; favs = favs.filter(f => f !== had); }
+  else {
+    const name = prompt('Name this favourite', site(url));
+    if (name === null) return;
+    favs.push({ name: name.trim() || site(url), url });
+  }
+  drawFavs();
+  if (hosted) { keep(); return; }
+  try {
+    const r = await fetch('/api/favourites', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ items: favs }) });
+    if (!r.ok) throw 0;
+  } catch { say('Your PC could not save that favourite.', true); }
+}
+function drawFavs() {
+  $('favs').hidden = !favs.length;
+  $('fav-list').replaceChildren(...favs.map(f => {
+    const b = document.createElement('button');
+    b.textContent = f.name;
+    // Goes in the first empty box, or the box you last touched when all are full.
+    b.onclick = () => {
+      const empty = links.slice(0, count).findIndex(l => !l), i = empty >= 0 ? empty : Math.min(target, count - 1);
+      links[i] = f.url;
+      keep();
+      drawBoxes();
+      say(`${f.name} added to ${count === 1 ? 'the screen' : 'box ' + (i + 1)}.`);
+    };
+    return b;
+  }));
+  drawBoxes();
+}
+
+const digit = n => `<svg class="n" aria-hidden="true"><use href="#n${n}"/></svg>`;
+
+function drawBoxes() {
+  document.querySelector(`#layout input[value="${count}"]`).checked = true;
+  $('boxes').dataset.n = count;
+  $('boxes').replaceChildren(...links.slice(0, count).map((url, i) => {
+    const d = document.createElement('div');
+    d.className = 'box';
+    d.dataset.i = i;
+    d.innerHTML = `<div class="box-top">
+        ${count === 1 ? `<div class="num">${digit(1)}</div>` : `<button type="button" class="num" aria-label="Move box ${i + 1}">${digit(i + 1)}</button>`}
+        <label for="u${i}"><b>${count === 1 ? 'Full screen' : PLACES[count][i]}</b><small></small></label>
+        <button type="button" class="wipe star" aria-label="Favourite"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.6l2.6 5.3 5.8.85-4.2 4.1 1 5.8L12 16.9l-5.2 2.75 1-5.8-4.2-4.1 5.8-.85z"/></svg></button>
+        <button type="button" class="wipe" aria-label="Clear box ${i + 1}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button>
+      </div>
+      <div class="link">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13.6a4.6 4.6 0 0 0 6.9.5l2.8-2.8a4.6 4.6 0 0 0-6.5-6.5l-1.6 1.6M14 10.4a4.6 4.6 0 0 0-6.9-.5l-2.8 2.8a4.6 4.6 0 0 0 6.5 6.5l1.6-1.6"/></svg>
+        <textarea id="u${i}" placeholder="Paste a link here" autocapitalize="off" autocorrect="off" spellcheck="false"></textarea>
+        <span aria-hidden="true"></span>
+      </div>
+      <p class="err" id="e${i}"></p>`;
+    const t = d.querySelector('textarea'), wipe = d.querySelector('.wipe:not(.star)'), star = d.querySelector('.star');
+    const sum = () => { d.querySelector('small').textContent = site(links[i]); d.querySelector('.link span').textContent = fileName(links[i]); d.classList.toggle('full', !!links[i]); wipe.hidden = star.hidden = !t.value; star.setAttribute('aria-pressed', favs.some(f => f.url === links[i])); };
+    t.value = url;
+    sum();
+    t.oninput = () => {
+      // Shared text often wraps the link in other words: keep just the link.
+      const inside = /\s/.test(t.value.trim()) && t.value.match(/https?:\/\/\S+/i);
+      if (inside) t.value = inside[0];
+      links[i] = t.value.trim(); d.querySelector('.err').textContent = ''; sum(); tip(); keep(); };
+    if (count > 1) movable(d, i);
+    wipe.onclick = () => { t.value = ''; t.oninput(); t.focus(); };
+    star.onclick = () => toggleFav(links[i]);
+    t.onfocus = () => { target = i; t.select(); };     // so pasting replaces the old link
+    t.onblur = () => { t.scrollTop = 0; };
+    // On a phone, a pasted link is done: put the keyboard away and show its name.
+    t.onpaste = () => { if (matchMedia('(pointer: coarse)').matches) setTimeout(() => { if (/^https?:\/\/\S+\.\S/i.test(t.value.trim())) t.blur(); }, 50); };
+    t.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); $('form').requestSubmit(); } };
+    return d;
+  }));
+  moving = -1;
+  tip();
+}
+function tip() { $('move-tip').hidden = count === 1 || !links.slice(0, count).some(Boolean); }
+
+// With 2 boxes, one can be bigger. The TV remembers which and says so. One that does not is too old for it.
+let sized = {};      // just picked: the TV has yet to say so
+function drawSize() {
+  const tv = tvs.find(t => t.id === $('tv').value), can = tv && tv.online && typeof tv.size === 'number';
+  $('size').hidden = !can || count !== 2;
+  if (!can) return;
+  const now = sized.id === tv.id && Date.now() < sized.until ? sized.value : tv.size;
+  document.querySelectorAll('#size button').forEach(b => b.setAttribute('aria-pressed', +b.value === (now > 4 ? 5 : now > 2 ? 3 : now)));
+  $('size').querySelector('[value="5"]').hidden = !(tv.sizes >= 7);
+}
+document.querySelectorAll('#size button').forEach(b => b.onclick = async () => {
+  const tv = $('tv').value, now = sized.id === tv && Date.now() < sized.until ? sized.value : tvs.find(t => t.id === tv).size;
+  let value = +b.value;
+  if (value > 2) {      // the big one stays big, and a second tap swaps them
+    const swap = now === value || now === value + 1;
+    if (now && (now % 2 === 0) !== swap) value++;
+  }
+  sized = { id: tv, value, until: Date.now() + 5000 };
+  drawSize();
+  if (!await send({ type: 'size', value })) { sized = {}; drawSize(); } else say(value > 2 ? `Tap ${value > 4 ? 'Overlap' : 'Corner'} again to swap the two.` : '');
+});
+
+// Moving a link: drag its number onto another box, or tap the number and then the box.
+let moving = -1;
+function hold(i) {
+  moving = moving === i ? -1 : i;
+  document.querySelectorAll('.box').forEach((b, j) => {
+    b.classList.toggle('from', j === moving);
+    b.classList.toggle('pick', moving >= 0 && j !== moving);
+  });
+  if (moving >= 0) say('Now tap the box to swap it with.'); else say('');
+}
+function movable(d, i) {
+  const num = d.querySelector('.num');
+  let start = null, dragged = false, over = null;
+  num.onpointerdown = e => { if (e.button) return; start = e; dragged = false; num.setPointerCapture(e.pointerId); };
+  num.onpointermove = e => {
+    if (!start) return;
+    const x = e.clientX - start.clientX, y = e.clientY - start.clientY;
+    if (!dragged && Math.hypot(x, y) < 8) return;
+    if (!dragged && moving >= 0) hold(moving);
+    dragged = true;
+    d.classList.add('held');
+    d.style.transform = `translate(${x}px, ${y}px)`;
+    const under = document.elementFromPoint(e.clientX, e.clientY), box = under && under.closest('.box');
+    if (over && over !== box) over.classList.remove('over');
+    over = box && box !== d ? box : null;
+    if (over) over.classList.add('over');
+  };
+  const drop = e => {
+    if (!start) return;
+    start = null;
+    d.classList.remove('held');
+    d.style.transform = '';
+    const to = over;
+    over = null;
+    if (to) { to.classList.remove('over'); if (e.type === 'pointerup') swap(i, +to.dataset.i); }
+  };
+  num.onpointerup = num.onpointercancel = drop;
+  num.onclick = e => {
+    if (dragged) { dragged = false; return; }
+    if (moving >= 0 && moving !== i) return;      // the box itself takes this tap
+    e.stopPropagation();
+    hold(i);
+  };
+  d.onclick = () => { if (moving >= 0 && moving !== i) swap(moving, i); };
+}
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && moving >= 0) hold(moving); });
+async function swap(a, b) {
+  const tv = tvs.find(t => t.id === $('tv').value);
+  // Already on the TV exactly like this? Then move it there too: it keeps playing.
+  const live = tv && tv.online && tv.boxes === count && saved.sent === tv.id + JSON.stringify(links.slice(0, count));
+  [links[a], links[b]] = [links[b], links[a]];
+  keep();
+  drawBoxes();
+  document.querySelectorAll('.box .num')[b].focus({ preventScroll: true });
+  if (!live) { say('Moved. Press Play on TV when you are ready.'); return; }
+  shown = '';
+  if (await sendBoxes()) say('Moved on the TV too.');
+}
+// The two can also trade places on the TV itself. It says so with a fingerprint of the links in their order, made
+// the same way in tv/app.js, and the links here follow. Only for the links this page sent.
+let sentAt = 0;
+function orderOf(items) {
+  const text = items.map(v => v.trim()).map(v => v && !v.includes('://') ? 'https://' + v : v).join('\n');
+  let h = 5381;
+  for (let i = 0; i < text.length; i++) h = (h * 33 ^ text.charCodeAt(i)) >>> 0;
+  return h.toString(36);
+}
+function followOrder() {
+  const tv = tvs.find(t => t.id === $('tv').value), [a, b] = links;
+  if (!tv || !tv.online || !tv.order || count !== 2 || a === b || moving >= 0) return;
+  if (Date.now() - sentAt < 6000 || document.activeElement.matches('#boxes input, #boxes textarea')) return;      // its answer may be older than what was just sent
+  if (saved.sent !== tv.id + JSON.stringify([a, b]) || tv.order !== orderOf([b, a])) return;
+  [links[0], links[1]] = [b, a];
+  saved.sent = tv.id + JSON.stringify([b, a]);
+  keep();
+  drawBoxes();
+  say('Swapped on the TV.');
+}
+async function sendBoxes() {
+  sentAt = Date.now();
+  const items = links.slice(0, count), tv = $('tv').value, res = await send({ type: 'play', items });
+  if (res) { saved.sent = tv + JSON.stringify(items); $('tip').hidden = true; keep(); }
+  return res;
+}
+
+function buttons(host, n, pressed, onpick) {
+  const key = n + ':' + pressed;
+  if (host.dataset.key === key) return;
+  host.dataset.key = key;
+  host.replaceChildren(...Array.from({ length: n }, (_, i) => {
+    const b = document.createElement('button');
+    b.innerHTML = digit(i + 1);
+    b.setAttribute('aria-label', 'Box ' + (i + 1));
+    b.setAttribute('aria-pressed', i === pressed);
+    b.onclick = () => onpick(i, i === pressed);
+    return b;
+  }));
+}
+
+// A list is as wide as its longest choice, which left a gap beside a short name. Fit the name that shows.
+const ruler = document.createElement('canvas').getContext('2d');
+function fitName() {
+  const sel = $('tv'), look = getComputedStyle(sel), pick = sel.selectedOptions[0];
+  if (!pick) return;
+  ruler.font = `${look.fontWeight} ${look.fontSize} ${look.fontFamily}`;
+  sel.style.width = Math.ceil(ruler.measureText(pick.text).width + parseFloat(look.paddingLeft) + parseFloat(look.paddingRight)) + 2 + 'px';
+}
+addEventListener('resize', fitName);
+
+function draw() {
+  $('none').hidden = tvs.length > 0 || hosted;
+  $('pair').hidden = !(hosted && (pairing || !tvs.length));
+  $('pair-cancel').hidden = !tvs.length;
+  $('form').hidden = $('tv-pick').hidden = !tvs.length;
+  $('tip').hidden = !hosted || !tvs.length || pairing || !!saved.sent;      // until the first link is sent
+  const sel = $('tv'), want = sel.value || saved.tv;
+  const key = JSON.stringify(tvs.map(t => [t.id, t.name, t.online]));
+  if (sel.dataset.key !== key) {     // rebuild only on change, so an open picker is not disturbed
+    sel.dataset.key = key;
+    sel.replaceChildren(...tvs.map(t => new Option(t.name + (t.online ? '' : ' (closed)'), t.id)));
+    if (hosted) sel.append(new Option('Rename this TV\u2026', '='), new Option('Pair another TV\u2026', '+'), new Option('Remove this TV\u2026', '-'));
+    const pick = tvs.find(t => t.id === want && t.online) || tvs.find(t => t.online) || tvs.find(t => t.id === want) || tvs[0];
+    if (pick) sel.value = saved.tv = pick.id;
+  }
+  fitName();
+  const tv = tvs.find(t => t.id === sel.value);
+  $('dot').className = tv && tv.online ? 'on' : '';
+  followOrder();
+  drawSize();
+  if (!tv) { $('now').hidden = true; return; }
+  const active = tv.online && ['waiting', 'loading', 'playing', 'paused'].includes(tv.state);
+  $('now').hidden = !active;
+  if (active) {
+    const multi = tv.boxes > 1, single = !multi || tv.full >= 0;
+    $('now-line').textContent = { waiting: 'Getting your boxes ready…', loading: 'Loading', paused: 'Paused', playing: 'Playing' }[tv.state];
+    $('now-time').textContent = !tv.duration && single && tv.state === 'playing' ? (tv.late >= 5 ? clock(tv.late) + ' behind live' : 'Live') : tv.name;
+    drawQuality(tv);
+    drawCaptions(tv);
+    $('single').hidden = !single || tv.state === 'waiting';
+    $('multi').hidden = !multi;
+    $('timeline').hidden = !tv.duration;
+    follow(tv);
+    $('toggle').className = tv.state === 'paused' ? 'paused' : '';
+    $('toggle').setAttribute('aria-label', tv.state === 'paused' ? 'Play' : 'Pause');
+    document.querySelectorAll('[data-jump]').forEach(b => b.hidden = !tv.duration && !(tv.late >= 5 || b.dataset.jump < 0 && tv.back >= 10));
+    $('go-live').hidden = !(tv.late >= 5) || !single;
+    if (multi) {
+      buttons($('audio'), tv.boxes, tv.audio, (i, on) => send({ type: 'audio', value: on ? -1 : i }));   // again to mute
+      buttons($('full'), tv.boxes, tv.full, (i, on) => send({ type: 'full', value: on ? -1 : i }));
+    }
+  }
+  // Announce each new problem once.
+  const now = JSON.stringify([tv.id, tv.errors, tv.error]);
+  const quiet = shown === null;      // just opened or paired: old problems are not news
+  if (now !== shown) {
+    shown = now;
+    (tv.errors || []).forEach((e, i) => { if ($('e' + i) && tv.errors.length === count) $('e' + i).textContent = e ? 'This link ' + e + '.' : ''; });
+    if (tv.error && !quiet) say(tv.error, true);
+  }
+}
+
+// ---- the time slider ----
+// The TV says where it is every few seconds. In between, the time keeps running here.
+let spot = {}, held = null;
+const reached = () => Math.min(spot.length, spot.time + (spot.runs ? (Date.now() - spot.at) / 1000 : 0));
+function follow(tv) {
+  if (held && (held.id !== tv.id || held.length !== tv.duration)) letGo();
+  if (!tv.duration) { spot = {}; return; }
+  const runs = tv.state === 'playing', same = spot.id === tv.id && spot.length === tv.duration;
+  let time = tv.time, until = 0;
+  if (same) {
+    const here = reached(), off = Math.abs(tv.time - here);
+    if (Date.now() < spot.until && off > 7) { time = here; until = spot.until; }     // a time was just picked: the TV has yet to get there
+    else if (runs && off <= 7) time = here;                                          // its report is a little old, not wrong
+  }
+  spot = { id: tv.id, seek: tv.seek, length: tv.duration, time, runs, until, at: Date.now() };
+  drawTime();
+}
+function drawTime() {
+  if (!spot.length) return;
+  const time = held ? held.time : reached(), box = $('seek');
+  box.style.setProperty('--p', Math.min(1, time / spot.length));
+  $('at').textContent = clock(time);
+  $('length').textContent = '\u2212' + clock(spot.length - Math.floor(time));
+  box.setAttribute('aria-valuemax', Math.round(spot.length));
+  box.setAttribute('aria-valuenow', Math.round(time));
+  box.setAttribute('aria-valuetext', `${clock(time)} of ${clock(spot.length)}`);
+}
+setInterval(() => { if (spot.runs && !held && !document.hidden) drawTime(); }, 500);
+const within = time => Math.max(0, Math.min(time, spot.length - 1));
+async function goTo(time) {
+  const from = reached();
+  time = Math.round(within(time));
+  spot = { ...spot, time, at: Date.now(), until: Date.now() + 9000 };
+  drawTime();
+  // A TV app from before the slider only knows how to skip by some seconds.
+  const res = await send(spot.seek ? { type: 'seek', value: time } : { type: 'jump', value: Math.round(time - from) });
+  if (!res) spot.until = 0;
+}
+function letGo() {
+  held = null;
+  $('seek').className = $('seek-tip').textContent = '';
+}
+// A phone is only so wide, and a long video is hours. The further the finger is from the slider, the finer it moves.
+// A mouse is exact enough, and has the arrow keys.
+const SPEEDS = [[150, .05, 'Finest'], [95, .2, 'Finer'], [45, .5, 'Fine'], [0, 1, '']];
+$('seek').onpointerdown = e => {
+  if (!spot.length || held || e.button) return;
+  e.preventDefault();
+  const box = $('seek').getBoundingClientRect(), wide = box.width, x = e.clientX - box.left, mouse = e.pointerType === 'mouse';
+  let time = reached();
+  // A finger on the end of the bar takes hold of it. Anywhere else, the bar comes to the finger.
+  if (mouse || Math.abs(x - time / spot.length * wide) > 20) time = within(x / wide * spot.length);
+  held = { id: spot.id, length: spot.length, pointer: e.pointerId, mouse, wide, y: box.top + 20, time, from: time, x: e.clientX, speed: SPEEDS[3] };
+  $('seek').setPointerCapture(e.pointerId);
+  $('seek').className = 'held';
+  speedNote();
+  drawTime();
+};
+function speedNote() { $('seek-tip').textContent = held.speed[2] || (held.length > 1200 && !held.mouse ? 'Move up for finer steps' : ''); }
+$('seek').onpointermove = e => {
+  if (!held && e.pointerType === 'mouse' && spot.length) {
+    const box = $('seek').getBoundingClientRect(), x = Math.max(0, Math.min(box.width, e.clientX - box.left));
+    $('peek').style.left = x + 'px';
+    $('peek').textContent = clock(x / box.width * spot.length);
+  }
+  if (!held || e.pointerId !== held.pointer) return;
+  const speed = held.mouse ? SPEEDS[3] : SPEEDS.find(s => Math.abs(e.clientY - held.y) >= s[0]);
+  if (speed !== held.speed) { Object.assign(held, { speed, from: held.time, x: e.clientX }); speedNote(); }
+  held.time = within(held.from + (e.clientX - held.x) / held.wide * held.length * speed[1]);
+  drawTime();
+};
+$('seek').onpointerup = e => {
+  if (!held || e.pointerId !== held.pointer) return;
+  const time = held.time;
+  letGo();
+  goTo(time);
+};
+$('seek').onpointercancel = e => { if (held && e.pointerId === held.pointer) { letGo(); drawTime(); } };
+// Arrow keys move it too. Quick presses add up and are sent once.
+let keyTimer = 0;
+$('seek').onkeydown = e => {
+  const by = { ArrowLeft: -10, ArrowDown: -10, ArrowRight: 10, ArrowUp: 10, PageDown: -60, PageUp: 60, Home: -Infinity, End: Infinity }[e.key];
+  if (!by || !spot.length || held && held.pointer !== 'keys') return;
+  e.preventDefault();
+  if (!held) held = { id: spot.id, length: spot.length, pointer: 'keys', time: reached() };
+  held.time = within(held.time + by);
+  drawTime();
+  clearTimeout(keyTimer);
+  keyTimer = setTimeout(() => { if (held && held.pointer === 'keys') { const time = held.time; letGo(); goTo(time); } }, 600);
+};
+
+// Only when the video comes in more than one quality. Auto follows the connection. A quality
+// that is picked stays, even if the video has to stop and load for a moment.
+function drawQuality(tv) {
+  const pick = $('quality'), lower = [1440, 1080, 720, 480, 360].filter(q => q < tv.best).slice(0, 3);
+  if (lower.length) lower.unshift(tv.best);
+  $('quality-pick').hidden = !hosted || !lower.length && !tv.limit || !tv.best;
+  if (tv.limit && !lower.includes(tv.limit)) lower.unshift(tv.limit);
+  const key = tv.id + lower;
+  if (pick.dataset.key !== key) {
+    pick.dataset.key = key;
+    pick.replaceChildren(new Option('Auto', 0), ...lower.map(q => new Option(q + 'p', q)));
+  }
+  pick.options[0].textContent = tv.now && !tv.limit ? `Auto · ${tv.now}p` : 'Auto';
+  // What was just chosen stands until the TV has had time to answer.
+  if (Date.now() - (+pick.dataset.at || 0) > 6000 && document.activeElement !== pick) pick.value = tv.limit || 0;
+}
+$('quality').onchange = e => {
+  const q = +e.target.value;
+  e.target.dataset.at = Date.now();
+  e.target.blur();
+  send({ type: 'quality', value: q });
+  say(q ? `Staying at ${q}p. The video may stop to load now and then.` : 'Quality is automatic again.');
+};
+
+// Captions, when the video brings any.
+function drawCaptions(tv) {
+  const pick = $('captions'), names = tv.captions || [], key = tv.id + names.join('|');
+  $('captions-pick').hidden = !names.length;
+  if (pick.dataset.key !== key) {
+    pick.dataset.key = key;
+    pick.replaceChildren(new Option('Captions off', -1), ...names.map((name, i) => new Option(name, i)));
+  }
+  if (Date.now() - (+pick.dataset.at || 0) > 6000 && document.activeElement !== pick) pick.value = tv.caption ?? -1;
+}
+$('captions').onchange = e => {
+  e.target.dataset.at = Date.now();
+  e.target.blur();
+  send({ type: 'captions', value: +e.target.value });
+};
+
+// Unlocking the phone or coming back to the page shows the TV's state straight away.
+let timer = 0;
+document.addEventListener('visibilitychange', () => { if (!document.hidden) refresh(); });
+// The TV screen is a page of its own. Two of them in one browser would share a pairing and both play every link.
+const tabs = window.BroadcastChannel && new BroadcastChannel('castlink');
+let tvOpen = false;
+if (tabs) tabs.onmessage = e => { if (e.data === 'tv') tvOpen = true; };
+$('swap').querySelector('a').onclick = async e => {
+  e.preventDefault();
+  tvOpen = false;
+  if (tabs) { tabs.postMessage('tv?'); await new Promise(done => setTimeout(done, 250)); }
+  if (tvOpen) { alert('The TV screen is already open in another tab of this browser. Go to that tab to watch.'); return; }
+  if (confirm('Watch on this device instead?\n\nIt becomes a screen of its own, with its own code. Your TV keeps playing, and stays paired with this device.')) location.href = '/tv/';
+};
+
+async function refresh() {
+  if (!ready) return;           // the page can come into view before it knows what it is talking to
+  const asked = paired;
+  try {
+    const ask = hosted ? { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ tvs: paired }) } : {};
+    const reply = (await (await fetch('/api/tvs', ask)).json()).tvs;
+    if (!reply || asked !== paired) throw 0;     // paired or removed a TV meanwhile: this answer is old
+    tvs = reply;
+    const gone = tvs.filter(t => t.unpaired).map(t => t.id);     // someone pressed Unpair all phones on that TV
+    if (gone.length) {
+      paired = paired.filter(p => !gone.includes(p.id));
+      tvs = tvs.filter(t => !t.unpaired);
+      delete $('tv').dataset.key;
+      keep();
+      const text = 'Your TV was unpaired. Enter the new code on its screen to pair again.';
+      say(text, true);
+      $('pair-msg').textContent = text;
+    }
+    draw();
+  } catch {}
+  clearTimeout(timer);
+  timer = setTimeout(refresh, hosted ? (document.hidden ? 15000 : 2000) : 1000);
+}
+
+$('form').onsubmit = async e => {
+  e.preventDefault();
+  $('send').disabled = true;
+  if (document.activeElement.tagName === 'TEXTAREA') document.activeElement.blur();
+  say('Sending…');
+  shown = '';
+  const res = await sendBoxes();
+  $('send').disabled = false;
+  if (!res) return;
+  say(!res.online ? 'That screen is closed or asleep. Go back to CastLink on it within 10 minutes and this will play.'
+    : 'Sent to TV.');
+};
+$('layout').onchange = e => { count = +e.target.value; keep(); drawBoxes(); drawSize();
+  const tv = tvs.find(t => t.id === $('tv').value);
+  say(tv && tv.online && tv.boxes && tv.boxes !== count ? 'Press Play on TV to switch.' + (count > 1 && tv.boxes > 1 ? ' Videos that stay keep playing.' : '') : ''); };
+$('clear').onclick = () => { links.fill(''); keep(); drawBoxes(); say(''); };
+$('tv').onchange = () => {
+  if ($('tv').value === '-') {
+    const old = tvs.find(t => t.id === saved.tv) || tvs[0];
+    if (confirm(`Remove ${old.name} from this device? You can pair it again later.`)) {
+      paired = paired.filter(p => p.id !== old.id);
+      tvs = tvs.filter(t => t.id !== old.id);
+      saved.tv = '';
+      $('now').hidden = true;
+    }
+    delete $('tv').dataset.key;
+    $('tv').value = saved.tv;
+    keep();
+    draw();
+    return;
+  }
+  if ($('tv').value === '=') {
+    const tv = tvs.find(t => t.id === saved.tv) || tvs[0];
+    $('tv').value = tv.id;
+    rename(tv);
+    return;
+  }
+  if ($('tv').value === '+') { pairing = true; $('tv').value = saved.tv || tvs[0].id; draw(); $('code').focus(); return; }
+  saved.tv = $('tv').value;
+  keep();
+  draw();
+};
+async function rename(tv) {
+  if (!tv.online) { say(`Open CastLink on ${tv.name} first, then rename it.`, true); return; }
+  if (!(tv.can >= 2)) { say('This TV cannot be renamed from here yet. If CastLink shows an Update button on the TV, press it and try again.', true); return; }
+  const name = (prompt('Name this TV', tv.name) || '').trim().slice(0, 40);
+  if (!name || name === tv.name) return;
+  if (!await send({ type: 'rename', name })) return;
+  tv.name = name;
+  paired = paired.map(p => p.id === tv.id ? { ...p, name } : p);
+  keep();
+  draw();
+  say(`Renamed to ${name}.`);
+}
+// The TV's QR code opens this page with the pairing code after the #.
+function usePairLink() {
+  const code = /[#&]pair=([A-Za-z0-9]{6})\b/.exec(location.hash);
+  if (!code) return;
+  history.replaceState(null, '', location.pathname);
+  if (!hosted) return;
+  pairing = true;
+  draw();
+  $('code').value = code[1];
+  drawCode();
+  $('pair').requestSubmit();
+}
+window.addEventListener('hashchange', usePairLink);
+
+const cleanCode = text => (/pair=([a-z0-9]{6})/i.exec(text) || [0, text])[1].replace(/[^a-z0-9]/gi, '').slice(0, 6);
+function drawCode() {
+  const code = cleanCode($('code').value).toUpperCase();
+  [...$('code-tiles').children].forEach((box, i) => {
+    box.textContent = code[i] || '';
+    box.className = code[i] ? 'in' : i === code.length ? 'at' : '';
+  });
+}
+let codeWas = 0;
+$('code').oninput = () => {
+  const box = $('code'), code = cleanCode(box.value);
+  if (box.value !== code) box.value = code;      // a paste can bring spaces, or the whole address
+  $('code-tiles').className = $('pair-msg').textContent = '';
+  drawCode();
+  if (code.length === 6 && codeWas < 6) $('pair').requestSubmit();
+  codeWas = code.length;
+};
+// The boxes always fill from the left, so typing carries on at the end wherever they are tapped.
+$('code').onfocus = $('code').onclick = $('code').onkeyup = () => {
+  const box = $('code'), end = box.value.length;
+  if (box.selectionStart === box.selectionEnd && box.selectionEnd !== end) box.setSelectionRange(end, end);
+};
+$('pair-cancel').onclick = () => { pairing = false; draw(); };
+$('pair').onsubmit = async e => {
+  e.preventDefault();
+  if ($('pair-go').disabled) return;
+  $('pair-go').disabled = true;
+  $('pair-msg').textContent = '';
+  let ok = false, got = null;
+  for (let go = 0; go < 3 && !got; go++) {      // a lost reply is retried: the site allows it
+    try {
+      const r = await fetch('/api/pair', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ code: $('code').value }) });
+      got = await r.json();
+      ok = r.ok;
+    } catch { await new Promise(r => setTimeout(r, 1000)); }
+  }
+  $('pair-go').disabled = false;
+  if (!ok) { $('pair-msg').textContent = got ? got.error : 'Cannot reach CastLink. Check your internet connection.'; $('code-tiles').className = 'bad'; return; }
+  paired = [...paired.filter(p => p.id !== got.id), got];
+  tvs = [...tvs.filter(t => t.id !== got.id), { id: got.id, name: got.name, online: true }];
+  saved.tv = got.id;
+  pairing = $('setup').open = false;
+  shown = null;
+  $('code').value = '';
+  codeWas = 0;
+  drawCode();
+  delete $('tv').dataset.key;
+  $('tv').replaceChildren();
+  say(`Paired with ${got.name}.`);
+  keep();
+  draw();
+};
+$('stop').onclick = () => { say(''); send({ type: 'stop' }); };
+$('go-live').onclick = () => send({ type: 'jump', value: 99999 });
+$('toggle').onclick = () => send({ type: $('toggle').className === 'paused' ? 'resume' : 'pause' });
+document.querySelectorAll('[data-jump]').forEach(b => b.onclick = () => {
+  const by = +b.dataset.jump;
+  if (spot.length) { spot = { ...spot, time: within(reached() + by), at: Date.now(), until: Date.now() + 9000 }; drawTime(); }
+  send({ type: 'jump', value: by });
+});
+
+(async () => {
+  drawBoxes();
+  try { hosted = !!(await (await fetch('/api/hello')).json()).site; } catch {}
+  ready = true;
+  usePairLink();
+  $('tv-address').textContent = location.host + '/tv';
+  $('help').hidden = $('setup').hidden = $('swap').hidden = !hosted;
+  if (hosted) $('home').href = '/#home';      // the front page is on the website only
+  $('setup').open = !paired.length;      // new here: show it straight away
+  drawCode();
+  loadFavs();
+  await refresh();
+  if (!$('pair').hidden && matchMedia('(hover: hover)').matches) $('code').focus({ preventScroll: true });      // with a keyboard, just type
+})();
+</script>
+</body>
+</html>

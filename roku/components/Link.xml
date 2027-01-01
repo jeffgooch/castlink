@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component name="Link" extends="Task">
+  <interface>
+    <field id="command" type="assocarray" alwaysNotify="true" />
+    <field id="connected" type="boolean" value="false" />
+    <field id="code" type="string" />
+    <field id="post" type="assocarray" alwaysNotify="true" />
+  </interface>
+  <script type="text/brightscript" uri="Link.brs" />
+</component>

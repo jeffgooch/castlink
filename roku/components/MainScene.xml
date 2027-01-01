@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component name="MainScene" extends="Scene">
+  <interface>
+    <field id="exitApp" type="boolean" alwaysNotify="true" />
+  </interface>
+  <script type="text/brightscript" uri="MainScene.brs" />
+  <children>
+    <Rectangle width="1920" height="1080" color="0x10161DFF" />
+    <Group id="home">
+      <Poster uri="pkg:/images/icon.png" translation="[96,80]" width="193" height="145" />
+      <LayoutGroup layoutDirection="horiz" vertAlignment="center" translation="[300,152]">
+        <Label text="Cast" color="0xEEF2F5FF">
+          <Font role="font" uri="font:BoldSystemFontFile" size="72" />
+        </Label>
+        <Label text="Link" color="0xFFD166FF">
+          <Font role="font" uri="font:BoldSystemFontFile" size="72" />
+        </Label>
+      </LayoutGroup>
+      <Label text="On your phone or computer, open" translation="[120,330]" color="0xB4BFCAFF" />
+      <Label id="address" translation="[120,390]" color="0xFFD166FF">
+        <Font role="font" uri="font:BoldSystemFontFile" size="130" />
+      </Label>
+      <Label id="note" translation="[120,570]" width="1650" wrap="true" color="0xB4BFCAFF" />
+    </Group>
+    <Video id="video" width="1920" height="1080" visible="false" enableUI="false" />
+    <Label id="busy" text="Loading" translation="[0,990]" width="1920" horizAlign="center" visible="false" />
+  </children>
+</component>

@@ -1,0 +1,45 @@
+# Builds the desktop apps on GitHub's own Windows, Mac and Linux computers, which is free for a public project.
+# To use it, copy this file to .github/workflows/desktop.yml on a branch called desktop-build and push that branch.
+# The finished files are under the run's Artifacts.
+name: Desktop apps
+on:
+  push:
+    branches: [desktop-build]
+permissions:
+  contents: read
+env:
+  SITE: https://castlink-tv.onrender.com
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest, ubuntu-22.04]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install pillow
+      - run: echo "$SITE" > site.txt
+      - if: runner.os == 'macOS'
+        run: rustup target add aarch64-apple-darwin x86_64-apple-darwin && brew install ffmpeg
+      - if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libwebkit2gtk-4.1-dev xvfb ffmpeg gstreamer1.0-plugins-good gstreamer1.0-plugins-bad gstreamer1.0-libav
+      - run: python desktop/build_desktop.py
+      - if: hashFiles('desktop/selftest.py') != '' && runner.os != 'Windows'
+        run: python desktop/selftest.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: castlink-${{ runner.os }}
+          path: |
+            dist/CastLink-*
+            dist/test-*

@@ -1,0 +1,325 @@
+/* Every number, drawn to match the logo rings (made by design/numbers/font.py) */
+@font-face { font-family: "CastLink Numbers"; font-weight: 400; src: url(data:font/woff;base64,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) format("woff"); unicode-range: U+30-39; }
+@font-face { font-family: "CastLink Numbers"; font-weight: 700; src: url(data:font/woff;base64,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) format("woff"); unicode-range: U+30-39; }
+/* Sized for a 1920x1080 TV canvas. The glass is painted, not blurred: many TVs cannot
+ * blur, and none can blur the video behind the page. No flex gap or grid either, as
+ * older TVs lack them. */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { height: 100%; overflow: hidden; }
+body { width: 1920px; height: 1080px; overflow: hidden; -webkit-transform-origin: 0 0; transform-origin: 0 0; }
+body { background: #0a1424; color: #eef2f5; font-family: "CastLink Numbers", "LG Smart UI", "SamsungOne", "Segoe UI", Arial, sans-serif; font-size: 32px; }
+/* Samsung draws video behind the page, so the page must be see-through while playing. */
+body.playing { background: transparent; }
+body.playing.html5 { background: #000; }
+.hidden { display: none !important; }
+
+#avplay, #video { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; display: none; }
+body.playing.html5 #video { display: block; background: #000; }
+#grid { display: none; position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: hidden; background: #000; }
+#grid video { position: absolute; background: #000; }
+#boxes { position: relative; z-index: 3; }
+body.playing.avplay #avplay { display: block; }
+body.playing #home { display: none; }
+
+.glass {
+  background: linear-gradient(160deg, rgba(130,170,220,.22), rgba(60,98,150,.13) 45%, rgba(40,70,116,.19));
+  box-shadow: inset 0 2px 0 rgba(255,255,255,.2), inset 0 0 0 1px rgba(255,255,255,.08), 0 30px 60px -30px rgba(0,0,0,.6);
+}
+
+#home { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; padding: 48px 96px; background:
+  radial-gradient(1100px 800px at 94% -6%, rgba(63,116,192,.22), rgba(63,116,192,0) 70%),
+  radial-gradient(1300px 1000px at -8% 40%, rgba(36,68,110,.8), rgba(36,68,110,0) 70%),
+  radial-gradient(1100px 900px at 104% 104%, rgba(36,68,110,.65), rgba(36,68,110,0) 70%), #0a1424; }
+
+header { display: flex; align-items: center; height: 96px; padding: 0 14px 0 16px; border-radius: 48px; }
+#logo { width: 90px; height: 76px; margin: 0 20px 0 14px; }
+h1 { flex: 1; font-size: 60px; font-weight: 900; letter-spacing: -1px; }
+h1 b { color: #ffd166; }
+/* To the remote page and back. Only on phones and computers: a TV has no use for it. */
+.swap { display: inline-block; white-space: nowrap; padding: 8px; border-radius: 40px; font-size: 28px; line-height: 48px; background: rgba(4,9,18,.5); }
+.swap.hidden { display: none; }
+.swap b, .swap a { display: inline-block; padding: 0 30px; border-radius: 30px; font-weight: 700; color: #c9d2dc; text-decoration: none; }
+.swap b { color: #16202a; background: linear-gradient(#ffdf94, #ffbe3c); }
+.swap a:hover { color: #fff; }
+.swap svg { width: 34px; height: 34px; margin-right: 12px; vertical-align: -6px; fill: none; stroke: currentColor; stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; }
+#home .swap { position: absolute; left: 50%; top: 64px; -webkit-transform: translateX(-50%); transform: translateX(-50%); }
+/* A window can be any shape. There the background belongs to all of it, not only to the part the page fills. */
+html.wide { background:
+  radial-gradient(57vw 74vh at 94% -6%, rgba(63,116,192,.22), rgba(63,116,192,0) 70%),
+  radial-gradient(68vw 93vh at -8% 40%, rgba(36,68,110,.8), rgba(36,68,110,0) 70%),
+  radial-gradient(57vw 83vh at 104% 104%, rgba(36,68,110,.65), rgba(36,68,110,0) 70%), #0a1424; }
+.wide body, .wide #home { background: none; }
+.wide body.playing.html5 { background: #000; }
+html.wide:has(body.playing) { background: #000; }
+.wide body:not(.playing) { overflow: visible; }
+/* Dark blues fade in steps wide enough to see. Grain too fine to notice breaks them up. */
+html.wide::after { content: ""; position: fixed; z-index: 99; left: 0; top: 0; right: 0; bottom: 0; pointer-events: none; background: url(data:image/png;base64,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); }
+html.wide:has(body.playing)::after { display: none; }
+/* The connection, and which TV this is. Only the second can be pressed, so only it looks like a button. */
+#link-state, #tv-chip { display: flex; align-items: center; height: 64px; padding: 0 28px 0 24px; border-radius: 32px; font-size: 28px; font-weight: 600; color: #eef2f5; }
+#tv-chip { background: rgba(4,9,18,.42); }
+#link-state::before { content: ""; width: 14px; height: 14px; margin-right: 16px; border-radius: 50%; background: #ffb454; box-shadow: 0 0 0 6px rgba(255,180,84,.2); }
+#link-state.ok::before { background: #7fd8a4; box-shadow: 0 0 0 6px rgba(127,216,164,.2); }
+#tv-chip svg { flex: none; width: 34px; height: 34px; margin-right: 14px; fill: none; stroke: #ffd166; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+h2 { font-size: 34px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; }
+
+/* A new version of the Fire TV app. It takes the place of the remote tips while it is there. */
+#update { display: flex; align-items: center; height: 116px; margin-top: 20px; padding: 0 20px 0 18px; border-radius: 40px; background: linear-gradient(160deg, rgba(74,66,42,.96), rgba(30,32,34,.96) 60%); box-shadow: inset 0 0 0 3px rgba(255,209,102,.6), 0 24px 50px -20px rgba(0,0,0,.6); }
+#update.hidden { display: none; }
+#update + #panel { margin-top: 20px; }
+#update.hidden + #panel { margin-top: 28px; }
+#update:not(.hidden) ~ #keys, #update:not(.hidden) ~ #keys-title { display: none; }
+#update i { flex: none; width: 80px; height: 80px; margin-right: 24px; border-radius: 24px; color: #16202a; background: linear-gradient(#ffdf94, #ffbe3c); }
+#update svg { width: 56px; height: 56px; margin: 12px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+#update span { flex: 1; font-size: 26px; line-height: 1.35; color: #c9ced2; }
+#update strong { display: block; font-size: 34px; color: #eef2f5; }
+#update b { font-weight: 400; }
+#update-track { flex: none; width: 760px; height: 12px; border-radius: 6px; background: rgba(255,255,255,.16); overflow: hidden; }
+#update-fill { width: 0; height: 12px; border-radius: 6px; background: linear-gradient(90deg, #ffdf94, #e79a24); }
+#update em { flex: none; width: 120px; margin-right: 16px; font-style: normal; font-weight: 700; font-size: 34px; text-align: right; }
+#update button { flex: none; padding: 17px 56px; }
+#update .hidden { display: none; }
+#panel { margin-top: 28px; padding: 38px 48px 34px; border-radius: 44px; }
+#panel-top { display: flex; align-items: center; height: 48px; }
+#panel-title { flex: 1; padding-left: 22px; border-left: 8px solid #ffc94f; line-height: 40px; }
+#panel-title.bad { border-color: #ff9c8f; }
+#tv-chip { margin: 0; cursor: pointer; box-shadow: none; }
+#tv-chip:hover, #tv-chip:focus { background: rgba(255,209,102,.16); box-shadow: 0 0 0 3px #ffd166; color: #fff; }
+#tv-chip #tv-edit { display: none; width: 32px; height: 32px; margin: 0 0 0 16px; }
+#tv-chip:hover #tv-edit, #tv-chip:focus #tv-edit { display: block; }
+#tv-name { max-width: 700px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* Scan, or type it in */
+#steps { display: flex; justify-content: space-between; margin-top: 30px; }
+.step { height: 420px; padding: 28px 32px; border-radius: 32px; background: rgba(4,9,18,.42); box-shadow: inset 0 0 0 2px rgba(255,255,255,.05), inset 0 3px 10px rgba(0,0,0,.25); }
+#step-scan { width: 500px; }
+#step-type { width: 1104px; }
+/* What to do is in large white letters, and how is below it. */
+.step-top { display: flex; align-items: center; height: 84px; font-size: 28px; line-height: 1.3; white-space: nowrap; color: #d3dce4; }
+.step-top strong { display: block; font-size: 40px; line-height: 1.15; font-weight: 700; letter-spacing: -.5px; color: #fff; }
+.step-top em { font-style: normal; }
+.step-top b { flex: none; width: 76px; height: 76px; margin-right: 20px; border-radius: 18px; color: #ffd166; background: rgba(255,209,102,.13); box-shadow: inset 0 0 0 2px rgba(255,209,102,.25); }
+.step-top svg { width: 56px; height: 56px; margin: 10px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+#qr { width: 276px; height: 276px; margin: 8px auto 0; padding: 16px; border-radius: 24px; background: #fff; }
+#qr.off { background: rgba(255,255,255,.06); }
+#qr svg { display: block; width: 244px; height: 244px; }
+#page-url { height: 132px; margin-top: 8px; line-height: 132px; text-align: center; font-weight: 700; letter-spacing: -2px; color: #ffd166; white-space: nowrap; }
+#page-address { display: inline-block; }
+#pair-code { display: flex; justify-content: center; }
+#pair-code i { display: block; width: 92px; height: 124px; margin: 0 6px; line-height: 122px; text-align: center; font-style: normal; font-size: 76px; font-weight: 700; border-radius: 20px; color: #fff; background: linear-gradient(170deg, rgba(130,170,220,.26), rgba(60,98,150,.14)); box-shadow: inset 0 2px 0 rgba(255,255,255,.2), inset 0 0 0 2px rgba(255,255,255,.05); }
+#pair-code i:nth-child(4) { margin-left: 34px; }
+#paste { text-align: center; font-size: 44px; font-weight: 600; line-height: 100px; color: #c9d2da; }
+
+#panel-foot { display: flex; align-items: center; min-height: 84px; margin-top: 28px; }
+#page-note { flex: 1; padding: 0 30px 0 4px; font-size: 31px; line-height: 1.35; font-weight: 600; color: #e6ecf1; }
+#page-note.bad { color: #ff9c8f; }
+#actions { flex: none; white-space: nowrap; }
+button { font: inherit; font-weight: 600; color: #eef2f5; background: rgba(255,255,255,.1); border: 0; border-radius: 48px; padding: 22px 44px; margin-left: 20px; box-shadow: inset 0 2px 0 rgba(255,255,255,.14); cursor: pointer; }
+button:focus { outline: none; background: linear-gradient(160deg, #ffe08f, #ffc142); color: #0a1424; box-shadow: 0 0 0 6px rgba(255,209,102,.28); }
+#dialog-buttons button { margin: 0 20px 0 0; }
+
+#keys-title { margin: 22px 0 0 6px; font-size: 26px; line-height: 1.35; font-weight: 600; color: #c3ced8; }
+#keys { display: flex; justify-content: space-between; margin-top: 14px; }
+.key { display: flex; align-items: center; width: 560px; height: 112px; padding: 0 20px 0 14px; border-radius: 34px; }
+.key i { flex: none; width: 84px; height: 84px; margin-right: 24px;  border-radius: 22px; color: #ffd166; background: rgba(255,209,102,.13); box-shadow: inset 0 0 0 2px rgba(255,209,102,.25); }
+.key svg { width: 60px; height: 60px; margin: 12px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.key span { font-size: 25px; line-height: 1.35; color: #d3dce4; }
+.key strong { display: block; font-size: 30px; color: #fff; }
+
+/* Over video: darker glass, so text stays readable on any picture. */
+.box { position: absolute; width: 960px; height: 540px; }
+/* The small one on top of the other: a shadow, so the two pictures do not run together. A line would look chosen. */
+.box.over { z-index: 1; box-shadow: 0 0 36px rgba(0,0,0,.6); }
+.box.over span { left: 14px; bottom: 14px; height: 48px; padding: 0 16px; font-size: 22px; border-radius: 24px; }
+/* The border stops where the small one covers it. A TV too old for this shows the line across. */
+.box.under { -webkit-clip-path: polygon(0 0, 100% 0, 100% 648px, 1152px 648px, 1152px 100%, 0 100%); clip-path: polygon(0 0, 100% 0, 100% 648px, 1152px 648px, 1152px 100%, 0 100%); }
+.box.aside { -webkit-clip-path: polygon(0 0, 100% 0, 100% 100%, 256px 100%, 256px 648px, 0 648px); clip-path: polygon(0 0, 100% 0, 100% 100%, 256px 100%, 256px 648px, 0 648px); }
+.box.aside span { left: auto; right: 28px; }
+.box.over .sound { padding: 0 6px; }
+.box.over svg { width: 34px; height: 34px; }
+.box.on { border: 6px solid #ffd166; border-radius: 14px; }
+.box.sel { border: 4px solid rgba(238,242,245,.35); border-radius: 12px; }
+.bold .box { border: 2px solid rgba(255,255,255,.28); border-radius: 12px; }
+.bold .box.over { border: 0; border-radius: 0; }
+.bold .box.on { border: 12px solid #ffd166; border-radius: 20px; }
+.bold .box.sel { border: 12px solid #a9b5c0; border-radius: 20px; }
+.box span { position: absolute; left: 28px; bottom: 28px; display: flex; align-items: center; height: 64px; padding: 0 26px; font-size: 30px; font-weight: 600; border-radius: 32px; color: #fff; background: rgba(15,17,20,.74); box-shadow: inset 0 2px 1px rgba(255,255,255,.38), inset 0 -2px 1px rgba(255,255,255,.14), inset 0 0 0 1px rgba(255,255,255,.13); }
+.box .sound { padding: 0 10px; background: rgba(13,20,27,.84); }
+.box.on .sound { color: #16202a; background: #ffd166; background: linear-gradient(#ffdf94, #ffbe3c); }
+.box svg { flex: none; width: 44px; height: 44px; fill: currentColor; }
+.box .w { fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; }
+.box b { overflow: hidden; white-space: nowrap; }
+.box svg + b { margin-left: 10px; padding-right: 18px; }
+.box .said { -webkit-animation: said 5s both; animation: said 5s both; }
+@-webkit-keyframes said { 0%, 92% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes said { 0%, 92% { opacity: 1; } 100% { opacity: 0; } }
+
+#unmute { display: none; position: absolute; z-index: 4; left: 0; right: 0; top: 48px; width: 700px; height: 84px; margin: 0 auto; align-items: center; justify-content: center; font-size: 32px; font-weight: 600; border-radius: 42px; color: #fff; background: rgba(15,17,20,.74); box-shadow: inset 0 2px 1px rgba(255,255,255,.38), inset 0 -2px 1px rgba(255,255,255,.14), inset 0 0 0 1px rgba(255,255,255,.13); }
+#unmute svg { width: 42px; height: 42px; margin-right: 16px; fill: currentColor; }
+#unmute .w { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+body.playing #unmute.on { display: flex; }
+
+/* What was just changed, when several boxes play. With one video the bar says it. */
+#note { display: none; position: absolute; z-index: 4; left: 0; right: 0; top: 48px; text-align: center; }
+#note b { display: inline-block; height: 84px; line-height: 84px; padding: 0 44px; font-size: 36px; font-weight: 600; border-radius: 42px; color: #fff; background: rgba(15,17,20,.74); box-shadow: inset 0 2px 1px rgba(255,255,255,.38), inset 0 -2px 1px rgba(255,255,255,.14), inset 0 0 0 1px rgba(255,255,255,.13); }
+#note.on { display: block; }
+body.playing #unmute.on + #note { top: 156px; }
+
+#osd { position: absolute; z-index: 4; left: 96px; bottom: 60px; width: 1728px; padding: 32px 48px 36px; border-radius: 44px; background: rgba(15,17,20,.76); box-shadow: inset 0 2px 1px rgba(255,255,255,.38), inset 0 -2px 1px rgba(255,255,255,.14), inset 0 0 0 1px rgba(255,255,255,.13), 0 18px 50px rgba(0,0,0,.3); }
+/* Real glass where the TV can blur. This bar only shows for a few seconds, so nothing else over the video does it. */
+@supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+  #osd { background: linear-gradient(rgba(44,50,58,.60), rgba(12,14,18,.60) 45%, rgba(24,28,34,.62)); -webkit-backdrop-filter: blur(22px) saturate(1.5); backdrop-filter: blur(22px) saturate(1.5); }
+}
+/* Blurring two or four playing videos is too much work for a Fire TV Stick, and they stutter. */
+#osd.plain { background: rgba(15,17,20,.88); -webkit-backdrop-filter: none; backdrop-filter: none; }
+#osd-title { font-size: 36px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#osd-title:empty { display: none; }
+#osd-row { display: flex; align-items: center; margin-top: 14px; }
+#osd-title:empty + #osd-row { margin-top: 0; }
+#osd-state { width: 330px; white-space: nowrap; }
+#osd-state.new { color: #ffd166; font-weight: 600; }
+#osd-track { flex: 1; height: 12px; background: rgba(255,255,255,.2); border-radius: 6px; overflow: hidden; }
+#osd-fill { height: 12px; width: 0; border-radius: 6px; background: linear-gradient(90deg, #ffdf94, #e79a24); }
+#osd-time { width: 340px; text-align: right; }
+
+/* Buttons for a pointer or a finger. On a remote, Up or Down brings them. */
+#osd { -webkit-transform-origin: 50% 100%; transform-origin: 50% 100%; }
+#osd-keys { display: none; align-items: center; margin-top: 22px; }
+#osd.keys #osd-keys { display: flex; }
+/* Pause and the skips sit in the middle, whatever is on either side. */
+#osd-keys .side { display: flex; flex: 1 1 0; align-items: center; }
+#osd-keys .end { justify-content: flex-end; }
+#osd-keys .mid { display: flex; flex: none; align-items: center; }
+#osd button { flex: none; width: 84px; height: 84px; margin: 0 5px; padding: 0; border-radius: 42px; background: transparent; box-shadow: none; }
+#osd button.hidden { display: none; }
+#osd button:hover { background: rgba(255,255,255,.14); }
+#osd button:focus { color: #0a1424; background: #ffd166; }
+#osd-keys svg { display: block; width: 52px; height: 52px; margin: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+#osd-keys text { font-size: 7.4px; font-weight: 700; text-anchor: middle; fill: currentColor; stroke: none; }
+#osd-keys .fill, #osd-keys .play { fill: currentColor; }
+#osd #k-play { width: 100px; height: 100px; margin: 0 14px; border-radius: 50px; }
+#osd #k-play svg { width: 64px; height: 64px; margin: 18px; }
+#k-play .pause { stroke-width: 4.2; }
+#k-play .play, #k-play.paused .pause, #k-sound .off, #k-sound.muted .on, #k-full .out, #k-full.is .in { display: none; }
+#k-play.paused .play, #k-sound.muted .off, #k-full.is .out { display: inline; }
+#k-volume { position: relative; display: flex; flex: none; }
+/* The desktop app's volume, in the bar beside its button. That button sits at the start of the empty part of the bar, and the slider opens into it. */
+#k-volume.on { order: -1; margin: 0 auto 0 10px; }
+#osd.small #k-volume.on { margin-left: 0; }
+#vol { display: none; position: absolute; left: 100%; top: 0; width: 360px; height: 84px; align-items: center; cursor: pointer; }
+#k-volume.on:hover #vol, #k-volume.turning #vol { display: flex; }
+#vol-text { width: 92px; margin-left: 24px; font-size: 28px; }
+#vol-grab { position: relative; flex: 1; height: 84px; margin-left: 22px; -webkit-user-select: none; user-select: none; }
+#vol-track { position: absolute; left: 0; right: 0; top: 34px; height: 16px; border-radius: 8px; background: rgba(255,255,255,.2); overflow: hidden; }
+#vol-fill { height: 16px; border-radius: 8px; background: linear-gradient(90deg, #ffdf94, #e79a24); }
+#vol-knob { position: absolute; top: 26px; width: 32px; height: 32px; margin-left: -16px; border-radius: 16px; background: #fff; box-shadow: 0 3px 10px rgba(0,0,0,.5); }
+/* Where 100% is, when the slider goes above it. */
+#vol-full { display: none; position: absolute; left: 50%; top: 24px; width: 4px; height: 36px; margin-left: -2px; border-radius: 2px; background: rgba(255,255,255,.6); }
+#k-volume.more #vol-full { display: block; }
+#k-captions.is { color: #ffd166; }
+#k-stop { color: #ff9c8f; }
+#osd #k-quality { width: auto; padding: 0 26px; font-size: 28px; }
+#osd #k-live { width: auto; height: 60px; margin: 0 0 0 28px; padding: 0 28px; font-size: 28px; color: #0a1424; background: #ffd166; }
+#osd #k-live.hidden, #osd.mix #osd-row { display: none; }
+#osd.mix #osd-keys { margin-top: 0; }
+/* What can be pressed is much taller than the bar, for the pointer of a TV remote. */
+#osd-grab { position: relative; display: flex; flex: 1; align-items: center; height: 72px; margin: -14px 0; -webkit-user-select: none; user-select: none; }
+#osd-knob, #osd-peek { display: none; position: absolute; -webkit-transform: translate(-50%, -50%); transform: translate(-50%, -50%); pointer-events: none; }
+#osd.keys #osd-knob { display: block; top: 50%; width: 36px; height: 36px; border-radius: 18px; background: #fff; box-shadow: 0 3px 10px rgba(0,0,0,.5); }
+#osd.keys #osd-peek { display: block; top: -26px; padding: 6px 22px; border-radius: 28px; font-size: 32px; font-weight: 700; white-space: nowrap; color: #0a1424; background: #fff; box-shadow: 0 6px 20px rgba(0,0,0,.4); }
+#osd-peek.hidden { display: none !important; }
+#osd.keys #osd-grab { cursor: pointer; }
+#osd.keys #osd-track { height: 20px; border-radius: 10px; }
+#osd.keys #osd-fill { height: 20px; border-radius: 10px; }
+#osd-track:focus { outline: none; box-shadow: 0 0 0 5px rgba(255,209,102,.55); }
+#osd-menu { position: absolute; right: 48px; bottom: 100%; min-width: 360px; max-height: 640px; margin-bottom: 18px; padding: 16px; overflow: auto; border-radius: 36px; background: rgba(20,23,28,.9); background: linear-gradient(rgba(44,50,58,.9), rgba(16,18,23,.9)); box-shadow: inset 0 2px 1px rgba(255,255,255,.38), inset 0 -2px 1px rgba(255,255,255,.14), inset 0 0 0 1px rgba(255,255,255,.13), 0 18px 50px rgba(0,0,0,.3); }
+#osd #osd-menu button { display: block; width: 100%; height: 76px; margin: 0; padding: 0 32px; text-align: left; font-size: 32px; white-space: nowrap; }
+#osd #osd-menu.pics { max-height: 690px; }
+#osd #osd-menu.pics button { height: 68px; padding: 0 30px 0 22px; }
+#osd-menu svg { display: inline-block; width: 84px; height: 50px; margin-right: 24px; vertical-align: middle; fill: none; stroke: currentColor; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+#osd-menu rect { fill: currentColor; stroke: none; }
+#osd-menu text { font-weight: 800; text-anchor: middle; fill: #141a22; stroke: none; }
+#osd-menu .tv { fill: none; stroke: currentColor; stroke-width: 2.4; stroke-opacity: .55; }
+#osd-menu .less { fill-opacity: .45; }
+#osd-menu .over { fill: #141a22; stroke: currentColor; stroke-width: 2.6; }
+#osd-menu button:focus text, #osd-menu button:focus .over { fill: #ffd166; }
+#osd-menu span { vertical-align: middle; }
+#osd-menu hr { height: 2px; margin: 8px 32px; border: 0; background: rgba(255,255,255,.16); }
+#osd #osd-menu button.is { color: #ffd166; }
+#osd #osd-menu button:focus { color: #0a1424; }
+#osd.plain #osd-menu { background: rgba(15,17,20,.88); }
+/* On a computer the menus are the same glass as the bar. A blur cannot see past a parent that
+ * blurs too, so the bar's own glass moves to a layer behind it. A TV has less power, so there only the bar blurs. */
+@supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+  html.wide #osd { background: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
+  html.wide #osd:before { content: ''; position: absolute; z-index: -1; left: 0; top: 0; right: 0; bottom: 0; border-radius: inherit; }
+  html.wide #osd:before, html.wide #osd #osd-menu { background: linear-gradient(rgba(44,50,58,.60), rgba(12,14,18,.60) 45%, rgba(24,28,34,.62)); -webkit-backdrop-filter: blur(22px) saturate(1.5); backdrop-filter: blur(22px) saturate(1.5); }
+}
+/* On a phone the bar is drawn larger, so it has less room: the time slider gets a line of its own. */
+#osd.small { padding: 22px 26px 18px; }
+#osd.small #osd-title { display: none; }
+#osd.small #osd-row { -webkit-flex-wrap: wrap; flex-wrap: wrap; margin-top: 0; }
+#osd.small #osd-grab { order: -1; flex: 1 0 100%; margin: -14px 0 0; }
+#osd.small #osd-state { flex: 1; width: auto; }
+#osd.small #osd-time { width: auto; margin-left: 20px; }
+#osd.small #osd-keys { margin-top: 6px; }
+#osd.small button, #osd.small #k-play { margin: 0; }
+#osd.small #k-quality { padding: 0 16px; }
+#osd.small #osd-menu, #osd.small #osd-menu.pics { right: 20px; max-height: 330px; }
+
+/* For a phone, in the phone's own sizes: app.js sets how large 1em is. */
+#drop { position: absolute; z-index: 9; left: 24px; top: 24px; right: 24px; bottom: 24px; border: 6px dashed #ffd166; border-radius: 48px; background: rgba(10,20,36,.82); pointer-events: none; }
+#drop b { position: absolute; left: 0; right: 0; top: 480px; text-align: center; font-size: 72px; }
+#here { position: absolute; z-index: 6; overflow: auto; padding: 2em 1.25em; line-height: 1.45; background: radial-gradient(60em 34em at 100% -10%, rgba(63,116,192,.24), rgba(63,116,192,0) 60%), radial-gradient(50em 50em at -20% 40%, rgba(36,68,110,.8), rgba(36,68,110,0) 60%), #0a1424; }
+#here .swap { margin-bottom: 1.4em; padding: .25em; border-radius: 3em; font-size: 1em; line-height: 2.3em; }
+#here .swap b, #here .swap a { padding: 0 1.1em; border-radius: 3em; }
+#here .swap a { color: #c9d2dc; }
+#here h2 { font-size: 1.9em; line-height: 1.15; text-transform: none; letter-spacing: -.02em; font-weight: 900; }
+#here p { margin-top: .7em; color: #cdd7e0; font-size: 1.06em; }
+#here p b { color: #eef2f5; }
+#here a, #here strong { color: #ffd166; }
+#here strong { white-space: nowrap; letter-spacing: .06em; }
+#here input { display: block; width: 100%; height: 3.4em; margin-top: 1.4em; padding: 0 1.1em; font: inherit; color: #eef2f5; border: 0; border-radius: 1em; background: rgba(4,9,18,.55); box-shadow: inset 0 0 0 .08em rgba(255,255,255,.16); }
+#here input:focus { outline: none; box-shadow: inset 0 0 0 .14em #ffd166; }
+#here button { display: block; width: 100%; margin: .8em 0 0; padding: .95em; border-radius: 3em; font-weight: 700; }
+#here form button { color: #0a1424; background: linear-gradient(160deg, #ffe08f, #ffc142); }
+#here button.hidden { display: none; }
+#here-note.bad { color: #ff9c8f; }
+#here-more { margin-top: 1.6em; padding: .4em 1.1em 1.1em; border-radius: 1.3em; background: rgba(130,170,220,.12); }
+body.playing #here { display: none; }
+video::cue { background: rgba(10,14,20,.78); color: #fff; }
+
+/* The dialog can open on top of this one. */
+/* The shadow darkens the rest of a window that is another shape than a TV. */
+.wide #settings, .wide #dialog { box-shadow: 0 0 0 4000px rgba(5,10,20,.82); }
+#settings { position: absolute; z-index: 7; left: 0; top: 0; width: 1920px; height: 1080px; background: rgba(5,10,20,.82); }
+#settings-box { position: relative; width: 1400px; margin: 110px auto 0; padding: 48px 56px 40px; border-radius: 44px; background-color: #12223a; }
+.set { display: flex; align-items: center; -webkit-flex-wrap: wrap; flex-wrap: wrap; min-height: 84px; padding: 26px 0; border-bottom: 2px solid rgba(255,255,255,.1); }
+.set.last { padding-bottom: 0; border: 0; }
+.set.hidden { display: none; }
+.set strong { width: 330px; font-size: 36px; }
+.set span { flex: 1; padding-right: 30px; font-size: 30px; line-height: 1.35; color: #c9d4de; overflow: hidden; text-overflow: ellipsis; }
+/* With a mouse, an X in the corner. With a TV remote, Done at the end. */
+#set-x { display: none; position: absolute; right: 32px; top: 32px; }
+.wide #set-x { display: block; }
+.wide #btn-done { display: none; }
+#set-x button { display: block; width: 72px; height: 72px; margin: 0; padding: 0; border-radius: 36px; }
+#set-x svg { display: block; width: 40px; height: 40px; margin: 16px; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; }
+#set-name { white-space: nowrap; }
+.set p { width: 100%; min-height: 84px; margin-top: 22px; font-size: 30px; line-height: 1.4; color: #c9d4de; }
+.picks { white-space: nowrap; }
+.picks button { padding: 17px 36px; }
+#set-quality button { margin-left: 14px; padding: 17px 30px; }
+#set-quality button:first-child { margin-left: 0; }
+.picks .is { color: #ffd166; box-shadow: inset 0 0 0 3px #ffd166; }
+.picks .is:focus { color: #0a1424; }
+#btn-settings svg { width: 38px; height: 38px; margin-right: 14px; vertical-align: -7px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; }
+
+#dialog { position: absolute; z-index: 8; left: 0; top: 0; width: 1920px; height: 1080px; background: rgba(5,10,20,.82); }
+/* Kept near the top so the on-screen keyboard does not cover it. */
+#dialog-box { width: 1300px; margin: 90px auto 0; padding: 52px; border-radius: 44px; background-color: #12223a; }
+#dialog-text { margin-top: 14px; color: #c3ccd4; word-wrap: break-word; }
+#dialog-input { width: 100%; margin-top: 28px; padding: 22px 30px; font: inherit; color: #eef2f5; background: rgba(4,9,18,.55); border: 4px solid rgba(255,255,255,.12); border-radius: 24px; }
+#dialog-input:focus { outline: none; border-color: #ffd166; }
+#dialog-buttons { margin-top: 30px; }

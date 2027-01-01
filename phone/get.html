@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a1424">
+<title>{{title}} · CastLink</title>
+<link rel="icon" type="image/png" href="/icon.png">
+<style>
+/* Every number, drawn to match the logo rings (made by design/numbers/font.py) */
+@font-face { font-family: "CastLink Numbers"; font-weight: 400; src: url(data:font/woff;base64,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) format("woff"); unicode-range: U+30-39; }
+@font-face { font-family: "CastLink Numbers"; font-weight: 700; src: url(data:font/woff;base64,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) format("woff"); unicode-range: U+30-39; }
+:root { color-scheme: dark; --bg: #0a1424; --text: #eef2f5; --muted: #a9b5c0; --gold: #ffd166; }
+* { box-sizing: border-box; }
+html { background: var(--bg); }
+body { margin: 0 auto; max-width: 760px; padding: calc(14px + env(safe-area-inset-top)) 14px 28px; color: var(--text); font: 17px/1.55 "CastLink Numbers", -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, sans-serif; overflow-wrap: break-word; }
+body::before { content: ""; position: fixed; inset: 0; z-index: -1; background:
+  radial-gradient(60vmax 46vmax at 92% -6%, rgba(63,116,192,.24), transparent 70%),
+  radial-gradient(70vmax 60vmax at -12% 34%, rgba(36,68,110,.8), transparent 70%), var(--bg); }
+.glass { background: linear-gradient(160deg, rgba(130,170,220,.20), rgba(60,98,150,.13) 45%, rgba(40,70,116,.18)); box-shadow: inset 0 1px 0 rgba(255,255,255,.22), inset 0 0 0 1px rgba(255,255,255,.07), 0 24px 48px -24px rgba(0,0,0,.55); }
+header { display: flex; align-items: center; gap: 10px; padding: 7px 7px 7px 10px; border-radius: 999px; }
+header img { height: 38px; margin-left: 2px; }
+header strong { flex: 1; font-size: 28px; line-height: 1.2; font-weight: 900; letter-spacing: -.025em; }
+header strong b { color: var(--gold); }
+header a { white-space: nowrap; padding: 10px 18px; border-radius: 999px; font-weight: 650; color: var(--text); text-decoration: none; background: rgba(255,255,255,.08); }
+main { margin-top: 14px; padding: 22px 20px; border-radius: 26px; }
+h1 { margin: 0 0 12px; font-size: 27px; line-height: 1.2; letter-spacing: -.02em; }
+h2 { margin: 30px 0 10px; font-size: 20px; line-height: 1.3; }
+h3 { margin: 22px 0 8px; font-size: 17px; line-height: 1.35; color: var(--gold); }
+p { margin: 0 0 14px; }
+a { color: var(--gold); }
+ol, ul { margin: 0 0 14px; padding-left: 26px; }
+li { margin-bottom: 8px; }
+li::marker { color: var(--gold); font-weight: 700; }
+code { padding: 2px 6px; border-radius: 6px; font: .85em "CastLink Numbers", ui-monospace, Consolas, monospace; background: rgba(4,9,18,.45); }
+main img { display: block; width: 100%; height: auto; margin: 6px 0 18px; border-radius: 12px; }
+main img[src$=".svg"] { border-radius: 0; }
+.back { font-size: 15px; }
+.pick { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; padding: 14px 18px; border-radius: 18px; color: var(--text); text-decoration: none; background: rgba(4,9,18,.38); box-shadow: inset 0 0 0 1px rgba(255,255,255,.06); }
+.pick:hover { background: rgba(4,9,18,.6); }
+.pick span { flex: 1; }
+.pick b, .pick small { display: block; }
+.pick small { font-size: 15px; color: var(--muted); }
+.pick i { width: 9px; height: 9px; border: solid var(--gold); border-width: 2px 2px 0 0; transform: rotate(45deg); }
+.go { display: block; padding: 15px; border-radius: 999px; text-align: center; font-weight: 750; color: var(--bg); text-decoration: none; background: linear-gradient(160deg, #ffe08f, #ffc142); }
+.note { padding: 12px 16px; border-radius: 14px; background: rgba(4,9,18,.38); }
+.foot { margin: 22px 0 0; font-size: 15px; }
+.wide { overflow-x: auto; margin-bottom: 14px; }
+table { width: 100%; border-collapse: collapse; font-size: 16px; }
+th, td { padding: 10px 12px 10px 0; text-align: left; vertical-align: top; border-bottom: 1px solid rgba(255,255,255,.12); }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+@media (max-width: 380px) { header strong { font-size: 23px; } header a { padding: 10px 13px; } }
+@media (max-width: 310px) { header { gap: 7px; } header img { height: 28px; } header strong { font-size: 19px; } header a { padding: 9px 11px; font-size: 14px; } }
+@media (min-width: 700px) { body { padding-top: 22px; } header img { height: 46px; margin-left: 6px; } header strong { font-size: 33px; } main { padding: 32px 36px; } }
+.files{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}@media(max-width:640px){.files{grid-template-columns:1fr 1fr}}.files~p code{white-space:nowrap}.go.small{display:inline-block;padding:11px 24px;font-size:15.5px}.go.small svg,.files svg{width:17px;height:17px;margin-right:7px;vertical-align:-3px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}.files a.go{white-space:nowrap}@media(max-width:360px){.files a.go{font-size:14px}.files svg{margin-right:4px}}.files a.go:first-child{grid-column:1/-1}.files a.go+a.go{color:#ffd98a;background:rgba(255,209,102,.13);box-shadow:inset 0 0 0 2px rgba(255,209,102,.75)}.files a.go{display:block;width:auto;margin:0;padding:11px 8px;font-size:15px;text-align:center;box-sizing:border-box}</style>
+</head>
+<body>
+<header class="glass"><img src="/mark.svg" alt=""><strong>Cast<b>Link</b></strong><a href="/remote">Send links</a></header>
+<main class="glass">
+{{body}}
+</main>
+</body>
+</html>
